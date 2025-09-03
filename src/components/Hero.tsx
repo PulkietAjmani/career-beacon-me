@@ -29,7 +29,7 @@ const Hero = () => {
             Enthusiastic AI & ML Hardware Engineering Student
           </p>
           <p className="text-lg text-white/70 mb-12 max-w-2xl mx-auto leading-relaxed">
-            Pioneering next-generation intelligent systems through cutting-edge machine learning, neural architecture design, and advanced hardware acceleration. Passionate about revolutionizing AI compute infrastructure and autonomous robotics.
+            Pioneering next-generation intelligent systems through cutting-edge machine learning, neural architecture design, and advanced hardware acceleration. Passionate about revolutionizing AI compute infrastructure and big data analytics pipelines.
           </p>
         </div>
         
