@@ -15,7 +15,7 @@ const experiences = [
   },
   {
     title: "Software Engineer",
-    company: "Queen's Vis U Robotics Team",
+    company: "Queen's Vex U Robotics Team",
     duration: "Sept 2024 - Apr 2025",
     location: "Kingston, ON",
     highlights: [
