@@ -9,8 +9,8 @@ const Contact = () => {
     <section className="py-20 px-6 relative bg-gradient-to-t from-primary/20 to-transparent">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-white mb-6">Let's Connect</h2>
-          <p className="text-xl text-white/70 max-w-2xl mx-auto">
+          <h2 className="text-5xl font-bold text-primary-foreground mb-6 font-playfair">Let's Connect</h2>
+          <p className="text-xl text-primary-foreground/70 max-w-2xl mx-auto">
             Open to new opportunities and exciting collaborations
           </p>
         </div>
@@ -20,37 +20,37 @@ const Contact = () => {
           <div className="space-y-8 animate-fade-in-delay">
             <Card className="glass-card hover:scale-105 transition-all duration-300">
               <CardHeader>
-                <CardTitle className="text-2xl text-white flex items-center">
+                <CardTitle className="text-2xl text-slate-800 flex items-center">
                   <Mail className="w-6 h-6 text-accent-bright mr-3" />
                   Email
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-white/80 text-lg">pulajmani@gmail.com</p>
+                <p className="text-slate-700 text-lg">pulajmani@gmail.com</p>
               </CardContent>
             </Card>
             
             <Card className="glass-card hover:scale-105 transition-all duration-300">
               <CardHeader>
-                <CardTitle className="text-2xl text-white flex items-center">
+                <CardTitle className="text-2xl text-slate-800 flex items-center">
                   <Phone className="w-6 h-6 text-accent-bright mr-3" />
                   Phone
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-white/80 text-lg">(416) 432-7632</p>
+                <p className="text-slate-700 text-lg">(416) 432-7632</p>
               </CardContent>
             </Card>
             
             <Card className="glass-card hover:scale-105 transition-all duration-300">
               <CardHeader>
-                <CardTitle className="text-2xl text-white flex items-center">
+                <CardTitle className="text-2xl text-slate-800 flex items-center">
                   <MapPin className="w-6 h-6 text-accent-bright mr-3" />
                   Location
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-white/80 text-lg">Kingston, ON / Toronto, ON</p>
+                <p className="text-slate-700 text-lg">Kingston, ON / Toronto, ON</p>
               </CardContent>
             </Card>
             
@@ -69,29 +69,29 @@ const Contact = () => {
           {/* Contact Form */}
           <Card className="glass-card animate-fade-in-delay-2">
             <CardHeader>
-              <CardTitle className="text-2xl text-white">Send a Message</CardTitle>
+              <CardTitle className="text-2xl text-slate-800">Send a Message</CardTitle>
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                  <label className="text-white/80 text-sm font-medium mb-2 block">Name</label>
-                  <Input className="bg-white/5 border-white/20 text-white placeholder:text-white/50" placeholder="Your Name" />
+                  <label className="text-slate-800 text-sm font-medium mb-2 block">Name</label>
+                  <Input className="bg-white/5 border-white/20 text-slate-800 placeholder:text-slate-600" placeholder="Your Name" />
                 </div>
                 <div>
-                  <label className="text-white/80 text-sm font-medium mb-2 block">Email</label>
-                  <Input className="bg-white/5 border-white/20 text-white placeholder:text-white/50" placeholder="your@email.com" />
+                  <label className="text-slate-800 text-sm font-medium mb-2 block">Email</label>
+                  <Input className="bg-white/5 border-white/20 text-slate-800 placeholder:text-slate-600" placeholder="your@email.com" />
                 </div>
               </div>
               
               <div>
-                <label className="text-white/80 text-sm font-medium mb-2 block">Subject</label>
-                <Input className="bg-white/5 border-white/20 text-white placeholder:text-white/50" placeholder="What's this about?" />
+                <label className="text-slate-800 text-sm font-medium mb-2 block">Subject</label>
+                <Input className="bg-white/5 border-white/20 text-slate-800 placeholder:text-slate-600" placeholder="What's this about?" />
               </div>
               
               <div>
-                <label className="text-white/80 text-sm font-medium mb-2 block">Message</label>
+                <label className="text-slate-800 text-sm font-medium mb-2 block">Message</label>
                 <Textarea 
-                  className="bg-white/5 border-white/20 text-white placeholder:text-white/50 min-h-32" 
+                  className="bg-white/5 border-white/20 text-slate-800 placeholder:text-slate-600 min-h-32" 
                   placeholder="Tell me about your project or opportunity..."
                 />
               </div>

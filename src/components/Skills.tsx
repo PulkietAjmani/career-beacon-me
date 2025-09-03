@@ -21,8 +21,8 @@ const Skills = () => {
     <section className="py-20 px-6 relative bg-gradient-to-b from-transparent to-primary/10">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-white mb-6">Technical Skills</h2>
-          <p className="text-xl text-white/70 max-w-2xl mx-auto">
+          <h2 className="text-5xl font-bold text-primary-foreground mb-6 font-playfair">Technical Skills</h2>
+          <p className="text-xl text-primary-foreground/70 max-w-2xl mx-auto">
             Comprehensive expertise across modern development technologies
           </p>
         </div>
@@ -31,7 +31,7 @@ const Skills = () => {
           {skillCategories.map((category, index) => (
             <Card key={index} className="glass-card hover:scale-105 transition-all duration-500 animate-fade-in-delay">
               <CardHeader>
-                <CardTitle className="text-2xl text-white text-center mb-4">
+                <CardTitle className="text-2xl text-slate-800 text-center mb-4">
                   {category.category}
                 </CardTitle>
               </CardHeader>

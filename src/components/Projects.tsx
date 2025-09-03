@@ -6,32 +6,39 @@ import { ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     title: "Human Activity Recognition System",
-    duration: "Jan 2025 - Apr 2025",
+    duration: "Jan 2025 – Apr 2025",
+    role: "Machine Learning Engineer",
+    location: "Kingston, ON",
     description: "Built and deployed a motion classification system using accelerometer data, achieving 100% test accuracy in detecting walking vs. jumping with a logistic regression model.",
-    technologies: ["Machine Learning", "Python", "Accelerometer Data", "Logistic Regression", "RMS Analysis", "Kurtosis", "Variance"],
+    technologies: ["Machine Learning", "Python", "Accelerometer Data", "Logistic Regression", "PyQt5", "Data Preprocessing"],
     highlights: [
-      "Engineered statistical features (RMS, skewness, kurtosis, variance) and applied noise reduction techniques",
+      "Built and deployed a motion classification system using accelerometer data, achieving 100% test accuracy in detecting walking vs. jumping with a logistic regression model",
+      "Engineered statistical features (RMS, skewness, kurtosis, variance) and applied noise reduction techniques (linear interpolation, moving averages) to preprocess time-series data collected via Phyphox",
       "Developed a Python-based desktop app using PyQt5, enabling user-driven activity predictions through custom CSV input and real-time data visualization"
     ]
   },
   {
-    title: "Automated Door Monitoring",
-    duration: "Sept 2024 - Dec 2024", 
+    title: "Automated Door Sensor",
+    duration: "Sept 2024 – Dec 2024", 
+    role: "Machine Learning Engineer",
+    location: "Kingston, ON",
     description: "Developed a real-time door monitoring app using React Native, C++, and Java, integrating Arduino with PIR sensors and Wi-Fi modules.",
-    technologies: ["React Native", "C++", "Java", "Arduino", "PIR Sensors", "Wi-Fi", "Real-time Monitoring"],
+    technologies: ["React Native", "C++", "Java", "Arduino", "PIR Sensors", "Wi-Fi", "SQL", "Real-time Systems"],
     highlights: [
-      "Enabled alerts and reduce unauthorized entries by 40%",
-      "Normalized SQL data models for sensor alerts, improving query performance and enabling real-time status tracking"
+      "Developed a real-time door monitoring app using React Native, C++, and Java, integrating Arduino with PIR sensors and Wi-Fi modules to enable alerts and reduce unauthorized entries by 40%",
+      "Normalized SQL data models for sensor alerts, improving query performance and enabling real-time status tracking, with potential to prevent 100+ incidents annually"
     ]
   },
   {
-    title: "Queen's O-Week Administration Software (USSOEV)",
-    duration: "Jan 2024 - April 2024",
-    description: "Created an API to manage 800+ profiles and 15 admin users, automating FREC hiring and reducing scheduling errors by 95%.",
-    technologies: ["API Development", "Power Automate", "VBA", "SQL", "Database Management"],
+    title: "Queen's O-Week Administration Software (ESSDEV)",
+    duration: "Jan 2024 – April 2024",
+    role: "Software Engineer, ML",
+    location: "Kingston, ON", 
+    description: "Created an API to manage 800+ profiles and 15 admin users, automating FREC hiring and reducing scheduling errors by 93%.",
+    technologies: ["API Development", "Power Automate", "VBA", "SQL", "Process Automation"],
     highlights: [
-      "Built a system using Power Automate, VBA, and SQL, improving process efficiency by 70%",
-      "Cutting manual processing time by 60% through automation"
+      "Created an API to manage 800+ profiles and 15 admin users, automating FREC hiring and reducing scheduling errors by 93%",
+      "Built a system using Power Automate, VBA, and SQL, improving process efficiency by 70% and cutting manual processing time by 60%"
     ]
   }
 ];
@@ -41,8 +48,8 @@ const Projects = () => {
     <section className="py-20 px-6 relative">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-white mb-6">Featured Projects</h2>
-          <p className="text-xl text-white/70 max-w-2xl mx-auto">
+          <h2 className="text-5xl font-bold text-primary-foreground mb-6 font-playfair">Featured Projects</h2>
+          <p className="text-xl text-primary-foreground/70 max-w-2xl mx-auto">
             Innovative solutions showcasing technical expertise and problem-solving skills
           </p>
         </div>
@@ -56,19 +63,23 @@ const Projects = () => {
                     {project.duration}
                   </Badge>
                 </div>
-                <CardTitle className="text-2xl text-white mb-4 group-hover:text-accent-bright transition-colors">
+                <CardTitle className="text-2xl text-slate-800 mb-2 group-hover:text-accent-bright transition-colors">
                   {project.title}
                 </CardTitle>
-                <p className="text-white/80 leading-relaxed mb-6">
+                <div className="mb-4">
+                  <p className="text-lg text-accent-bright font-semibold">{project.role}</p>
+                  <p className="text-sm text-primary-foreground/60">{project.location}</p>
+                </div>
+                <p className="text-slate-700 leading-relaxed mb-6">
                   {project.description}
                 </p>
               </CardHeader>
               <CardContent>
                 <div className="mb-6">
-                  <h4 className="text-white font-semibold mb-3">Key Achievements:</h4>
+                  <h4 className="text-slate-800 font-semibold mb-3">Key Achievements:</h4>
                   <ul className="space-y-2">
                     {project.highlights.map((highlight, idx) => (
-                      <li key={idx} className="text-white/70 text-sm leading-relaxed flex items-start">
+                      <li key={idx} className="text-slate-700 text-sm leading-relaxed flex items-start">
                         <span className="w-1.5 h-1.5 bg-accent-bright rounded-full mt-2 mr-2 flex-shrink-0"></span>
                         {highlight}
                       </li>
