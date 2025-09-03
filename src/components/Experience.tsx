@@ -53,9 +53,9 @@ const Experience = () => {
     <section className="py-20 px-6 relative">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-primary-foreground mb-6">Experience</h2>
+          <h2 className="text-5xl font-bold text-primary-foreground mb-6 font-playfair">Experience</h2>
           <p className="text-xl text-primary-foreground/70 max-w-2xl mx-auto">
-            Building innovative solutions across diverse technology stacks
+            A journey through diverse roles in software engineering and technology
           </p>
         </div>
         
@@ -65,7 +65,7 @@ const Experience = () => {
               <CardHeader>
                 <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                   <div>
-                    <CardTitle className="text-2xl text-primary-foreground mb-2">{exp.title}</CardTitle>
+                    <CardTitle className="text-2xl text-slate-800 mb-2">{exp.title}</CardTitle>
                     <p className="text-accent-bright text-lg font-semibold">{exp.company}</p>
                   </div>
                   <div className="text-right">
@@ -79,7 +79,7 @@ const Experience = () => {
               <CardContent>
                 <ul className="space-y-3">
                   {exp.highlights.map((highlight, idx) => (
-                    <li key={idx} className="text-primary-foreground/80 leading-relaxed flex items-start">
+                    <li key={idx} className="text-slate-700 leading-relaxed flex items-start">
                       <span className="w-2 h-2 bg-accent-bright rounded-full mt-2 mr-3 flex-shrink-0"></span>
                       {highlight}
                     </li>
