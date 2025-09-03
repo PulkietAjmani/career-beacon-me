@@ -55,7 +55,7 @@ const Experience = () => {
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-5xl font-bold text-primary-foreground mb-6 font-playfair">Experience</h2>
           <p className="text-xl text-primary-foreground/70 max-w-2xl mx-auto">
-            A journey through diverse roles in software engineering and technology
+            A journey through diverse roles in data science, ML engineering and computing
           </p>
         </div>
         
