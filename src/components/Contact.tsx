@@ -28,11 +28,11 @@ const Contact = () => {
         </div>
         
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 max-w-2xl mx-auto mb-12">
-          <a href="#" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">
+          <a href="https://github.com/PulkietAjmani" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">
             <Github className="w-8 h-8 text-blue-400 mb-2" />
             <span className="text-blue-300 font-mono text-sm">GitHub</span>
           </a>
-          <a href="#" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">
+          <a href="https://www.linkedin.com/in/pulkiet-a-764b5b293/" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">
             <Linkedin className="w-8 h-8 text-green-400 mb-2" />
             <span className="text-blue-300 font-mono text-sm">LinkedIn</span>
           </a>
