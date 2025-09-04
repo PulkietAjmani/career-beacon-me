@@ -34,14 +34,21 @@ const Skills = () => {
               <div>
                 <h3 className="text-green-400 font-bold mb-3 text-lg phosphor-text">Tools & Platforms:</h3>
                 <p className="leading-relaxed">
-                  Docker • Kubernetes • Git • VSCode • AWS Services • Azure • Power BI • Tableau • Qt Creator • JetBrains Suite • Android Studio
+                  Git • VSCode • AWS Services • Azure • Power BI • Tableau • Qt Creator • JetBrains Suite • Android Studio
                 </p>
               </div>
               
               <div>
-                <h3 className="text-green-400 font-bold mb-3 text-lg phosphor-text">Databases & DevOps:</h3>
+                <h3 className="text-green-400 font-bold mb-3 text-lg phosphor-text">Databases:</h3>
                 <p className="leading-relaxed">
-                  MySQL • MongoDB • Hadoop • Kanban • Infrastructure as Code • Grafana • Jira
+                  MySQL • MongoDB • Firebase
+                </p>
+              </div>
+              
+              <div>
+                <h3 className="text-green-400 font-bold mb-3 text-lg phosphor-text">DevOps:</h3>
+                <p className="leading-relaxed">
+                  Kubernetes • GCP • Docker
                 </p>
               </div>
               
