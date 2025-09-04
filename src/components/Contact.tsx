@@ -14,7 +14,7 @@ const Contact = () => {
             Let's Connect
           </h2>
           <p className="text-lg text-blue-300 mb-12 max-w-2xl mx-auto font-mono leading-relaxed">
-            I'm always interested in new opportunities, collaborations, and interesting conversations. Feel free to reach out if you'd like to chat!
+            I love connecting with others who share an interest in innovation and data-driven ideas. Reach out anytime — I'd be happy to chat!
           </p>
         </div>
         
