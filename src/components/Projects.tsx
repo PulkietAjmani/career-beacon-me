@@ -8,9 +8,7 @@ const projects = [
   {
     title: "Human Activity Recognition System",
     githubUrl: "https://github.com/PulkietAjmani/JumpPredictor",
-    duration: "Jan 2025 – Apr 2025", 
     role: "Machine Learning Engineer",
-    location: "Kingston, ON",
     description: "motion classification system with 100% accuracy",
     technologies: ["Python", "PyQt5", "Scikit-learn", "Machine Learning"],
     highlights: [
@@ -20,9 +18,7 @@ const projects = [
   {
     title: "Automated Door Sensor",
     githubUrl: "https://github.com/PulkietAjmani/DoorWebApp",
-    duration: "Sept 2024 – Dec 2024",
     role: "Machine Learning Engineer", 
-    location: "Kingston, ON",
     description: "real-time door monitoring app with arduino sensors",
     technologies: ["React Native", "C++", "Arduino", "SQL"],
     highlights: [
@@ -32,9 +28,7 @@ const projects = [
   {
     title: "Queen's O-Week Administration Software",
     githubUrl: null,
-    duration: "Jan 2024 – Apr 2024",
     role: "Software Engineer",
-    location: "Kingston, ON",
     description: "o-week management api for 800+ profiles",
     technologies: ["Power Automate", "VBA", "SQL", "REST API"],
     highlights: [
@@ -89,12 +83,6 @@ const Projects = () => {
                     )}
                     <p className="text-blue-400 text-lg font-mono mb-2 terminal-glow">{project.role}</p>
                     <p className="text-blue-300 leading-relaxed mb-4 font-mono">{project.description}</p>
-                  </div>
-                  <div className="text-right">
-                    <div className="bg-green-500/20 text-green-300 border border-green-500/30 px-3 py-1 rounded text-sm font-mono mb-2">
-                      {project.duration}
-                    </div>
-                    <p className="text-blue-200 text-sm font-mono">{project.location}</p>
                   </div>
                 </div>
                 
