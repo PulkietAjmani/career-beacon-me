@@ -36,7 +36,7 @@ const Contact = () => {
             <Linkedin className="w-8 h-8 text-green-400 mb-2" />
             <span className="text-blue-300 font-mono text-sm">LinkedIn</span>
           </a>
-          <a href="#" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">
+          <a href="https://drive.google.com/uc?export=download&id=1n1nZLCGeQM-TTwFQ28p8k9biQZwNTZm4" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">
             <FileText className="w-8 h-8 text-purple-400 mb-2" />
             <span className="text-blue-300 font-mono text-sm">Resume</span>
           </a>

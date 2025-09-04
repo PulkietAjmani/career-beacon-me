@@ -39,7 +39,7 @@ const navigationItems = [
 const socialItems = [
   { title: "GitHub", href: "https://github.com/PulkietAjmani", icon: Github, external: true },
   { title: "LinkedIn", href: "https://www.linkedin.com/in/pulkiet-a-764b5b293/", icon: Linkedin, external: true },
-  { title: "Resume", href: "#", icon: FileText, external: true },
+  { title: "Resume", href: "https://drive.google.com/uc?export=download&id=1n1nZLCGeQM-TTwFQ28p8k9biQZwNTZm4", icon: FileText, external: true },
   { title: "Twitter", href: "https://x.com/PulkietA", icon: Twitter, external: true },
 ];
 
