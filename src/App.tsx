@@ -4,7 +4,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { Github, Linkedin, FileText, Twitter } from "lucide-react";
+import { Github, Linkedin, FileText, X } from "lucide-react";
 import { AppSidebar } from "./components/AppSidebar";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
@@ -62,7 +62,7 @@ const App = () => (
                     rel="noopener noreferrer"
                     className="text-gray-400 hover:text-gray-300 hover:scale-110 transition-all duration-200"
                   >
-                    <Twitter className="w-5 h-5" />
+                    <X className="w-5 h-5" />
                   </a>
                 </div>
               </header>

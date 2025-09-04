@@ -2,7 +2,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Mail, Phone, Github, Linkedin, MapPin, Send, FileText, Twitter } from "lucide-react";
+import { Mail, Phone, Github, Linkedin, MapPin, Send, FileText, X } from "lucide-react";
 import TypewriterText from "./TypewriterText";
 
 const Contact = () => {
@@ -41,7 +41,7 @@ const Contact = () => {
             <span className="text-blue-300 font-mono text-sm">Resume</span>
           </a>
           <a href="https://x.com/PulkietA" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">
-            <Twitter className="w-8 h-8 text-gray-400 mb-2" />
+            <X className="w-8 h-8 text-gray-400 mb-2" />
             <span className="text-blue-300 font-mono text-sm">X</span>
           </a>
           <a href="tel:+14164327632" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">

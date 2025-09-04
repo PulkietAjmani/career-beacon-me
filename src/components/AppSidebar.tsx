@@ -9,8 +9,7 @@ import {
   Monitor,
   Github,
   Linkedin,
-  FileText,
-  Twitter
+  FileText
 } from "lucide-react";
 import { NavLink, useLocation } from "react-router-dom";
 
