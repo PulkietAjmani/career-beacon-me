@@ -6,7 +6,11 @@ import {
   FolderOpen, 
   Mail,
   Terminal,
-  Monitor
+  Monitor,
+  Github,
+  Linkedin,
+  FileText,
+  Twitter
 } from "lucide-react";
 import { NavLink, useLocation } from "react-router-dom";
 
@@ -25,11 +29,18 @@ import {
 
 const navigationItems = [
   { title: "About", href: "#about", icon: User },
-  { title: "Experience", href: "#experience", icon: Briefcase },
   { title: "Education", href: "#education", icon: GraduationCap },
+  { title: "Experience", href: "#experience", icon: Briefcase },
   { title: "Skills", href: "#skills", icon: Code },
   { title: "Projects", href: "#projects", icon: FolderOpen },
   { title: "Contact", href: "#contact", icon: Mail },
+];
+
+const socialItems = [
+  { title: "GitHub", href: "https://github.com/PulkietAjmani", icon: Github, external: true },
+  { title: "LinkedIn", href: "https://www.linkedin.com/in/pulkiet-a-764b5b293/", icon: Linkedin, external: true },
+  { title: "Resume", href: "#", icon: FileText, external: true },
+  { title: "Twitter", href: "https://x.com/PulkietA", icon: Twitter, external: true },
 ];
 
 export function AppSidebar() {
@@ -41,6 +52,14 @@ export function AppSidebar() {
     const element = document.querySelector(href);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  const handleLinkClick = (item: any) => {
+    if (item.external) {
+      window.open(item.href, '_blank', 'noopener,noreferrer');
+    } else {
+      scrollToSection(item.href);
     }
   };
 
@@ -71,8 +90,29 @@ export function AppSidebar() {
               {navigationItems.map((item) => (
                 <SidebarMenuItem key={item.title}>
                   <SidebarMenuButton 
-                    onClick={() => scrollToSection(item.href)}
+                    onClick={() => handleLinkClick(item)}
                     className="hover:bg-blue-500/10 hover:text-blue-300 text-blue-400 font-mono cursor-pointer"
+                  >
+                    <item.icon className="w-4 h-4" />
+                    {!isCollapsed && <span className="text-sm">{item.title}</span>}
+                  </SidebarMenuButton>
+                </SidebarMenuItem>
+              ))}
+            </SidebarMenu>
+          </SidebarGroupContent>
+        </SidebarGroup>
+
+        <SidebarGroup>
+          <SidebarGroupLabel className="text-green-400 font-mono text-xs uppercase tracking-wider">
+            {!isCollapsed ? "Connect" : "SOC"}
+          </SidebarGroupLabel>
+          <SidebarGroupContent>
+            <SidebarMenu>
+              {socialItems.map((item) => (
+                <SidebarMenuItem key={item.title}>
+                  <SidebarMenuButton 
+                    onClick={() => handleLinkClick(item)}
+                    className="hover:bg-green-500/10 hover:text-green-300 text-green-400 font-mono cursor-pointer"
                   >
                     <item.icon className="w-4 h-4" />
                     {!isCollapsed && <span className="text-sm">{item.title}</span>}
