@@ -71,28 +71,6 @@ const Hero = () => {
             />
           </div>
         </div>
-        
-        <div className="animate-fade-in-delay flex flex-wrap justify-center gap-4 mb-12">
-          <Button variant="outline" size="lg" className="terminal-card hover:scale-105 transition-all duration-300 text-blue-400 border-blue-500/50 hover:bg-blue-500/10 font-mono">
-            <Mail className="w-5 h-5 mr-2" />
-            EMAIL_CONNECT
-          </Button>
-          <Button variant="outline" size="lg" className="terminal-card hover:scale-105 transition-all duration-300 text-green-400 border-green-500/50 hover:bg-green-500/10 font-mono">
-            <Phone className="w-5 h-5 mr-2" />
-            PHONE_LINK
-          </Button>
-        </div>
-        
-        <div className="animate-fade-in-delay-2 flex justify-center gap-6">
-          <Button size="lg" className="bg-blue-600/80 hover:bg-blue-600 border-blue-400/50 hover:scale-105 transition-all duration-300 text-white font-mono terminal-border">
-            <Github className="w-5 h-5 mr-2" />
-            ./github
-          </Button>
-          <Button size="lg" className="bg-green-600/80 hover:bg-green-600 hover:scale-105 transition-all duration-300 text-white font-mono terminal-border">
-            <Linkedin className="w-5 h-5 mr-2" />
-            ./linkedin
-          </Button>
-        </div>
       </div>
       
       {/* Terminal status indicators */}
