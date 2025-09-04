@@ -50,24 +50,9 @@ const Education = () => {
             
             <div className="mt-6">
               <h4 className="text-blue-300 font-mono font-bold mb-4 text-lg">// Coursework:</h4>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                {[
-                  "Object Oriented Programming",
-                  "Data Structures & Algorithms", 
-                  "Data Science",
-                  "Distributed Systems",
-                  "Computer Architecture",
-                  "Microprocessor Systems",
-                  "Operating Systems",
-                  "Computer Networks",
-                  "Database Management Systems",
-                  "Digital Systems"
-                ].map((course, index) => (
-                  <div key={index} className="flex items-center text-blue-300 font-mono">
-                    <span className="text-green-400 mr-3 font-mono">&gt;</span>
-                    {course}
-                  </div>
-                ))}
+              <div className="flex items-center text-blue-300 font-mono">
+                <span className="text-green-400 mr-3 font-mono">&gt;</span>
+                Object Oriented Programming, Data Structures & Algorithms, Data Science, Distributed Systems, Computer Architecture, Microprocessor Systems, Operating Systems, Computer Networks, Database Management Systems, Digital Systems
               </div>
             </div>
           </div>
