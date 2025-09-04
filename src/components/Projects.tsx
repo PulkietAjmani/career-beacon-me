@@ -13,8 +13,7 @@ const projects = [
     description: "motion classification system with 100% accuracy detecting walking vs jumping",
     technologies: ["Python", "PyQt5", "Pandas", "Scikit-learn", "Phyphox", "Machine Learning"],
     highlights: [
-      "built statistical features and noise reduction for time-series data",
-      "created python/pyqt5 desktop app for real-time predictions"
+      "built statistical features and noise reduction for time-series data, created python/pyqt5 desktop app for real-time predictions"
     ]
   },
   {
@@ -25,8 +24,7 @@ const projects = [
     description: "real-time door monitoring app with arduino sensors reducing unauthorized entries by 40%",
     technologies: ["React Native", "C++", "Java", "Arduino", "PIR Sensors", "Wi-Fi", "SQL"],
     highlights: [
-      "integrated pir sensors with react native, c++, java",
-      "built sql models for real-time alerts and tracking"
+      "integrated pir sensors with react native, c++, java, built sql models for real-time alerts and tracking"
     ]
   },
   {
@@ -37,8 +35,7 @@ const projects = [
     description: "o-week management api for 800+ profiles reducing scheduling errors by 93%",
     technologies: ["Power Automate", "VBA", "SQL", "REST API", "Process Automation"],
     highlights: [
-      "used power automate, vba, sql improving efficiency by 70%",
-      "automated user management and scheduling system"
+      "used power automate, vba, sql improving efficiency by 70%, automated user management and scheduling system"
     ]
   }
 ];
