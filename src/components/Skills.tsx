@@ -48,7 +48,7 @@ const Skills = () => {
               <div>
                 <h3 className="text-green-400 font-bold mb-3 text-lg phosphor-text">Currently learning:</h3>
                 <p className="leading-relaxed">
-                  Machine Learning • Large Language Models • Unity • SolidWorks • Go • Office365 • Tkinter
+                  Machine Learning • Go • Prompt Engineering • System Design • Cloud Architecture • Full-Stack Development • Unity • Golf
                 </p>
               </div>
             </div>
