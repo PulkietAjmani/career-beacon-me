@@ -1,12 +1,29 @@
 import { Button } from "@/components/ui/button";
 import { Mail, Phone, Github, Linkedin } from "lucide-react";
+import TypewriterText from "./TypewriterText";
 
 const Hero = () => {
   return (
-    <section className="min-h-screen flex items-center justify-center relative overflow-hidden">
-      {/* Animated background */}
-      <div className="absolute inset-0 bg-gradient-primary opacity-90"></div>
-      <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2260%22%20height%3D%2260%22%20viewBox%3D%220%200%2060%2060%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cg%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Cg%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.05%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2230%22%20r%3D%222%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] animate-float"></div>
+    <section className="min-h-screen flex items-center justify-center relative overflow-hidden cyber-grid">
+      {/* Futuristic animated background */}
+      <div className="absolute inset-0 bg-gradient-primary"></div>
+      <div className="absolute inset-0 bg-gradient-cyber opacity-80"></div>
+      
+      {/* Matrix rain effect */}
+      <div className="absolute inset-0 opacity-10">
+        {[...Array(20)].map((_, i) => (
+          <div
+            key={i}
+            className={`absolute w-px bg-gradient-to-b from-cyan-400 to-transparent animate-matrix-rain`}
+            style={{
+              left: `${i * 5}%`,
+              height: '100px',
+              animationDelay: `${i * 0.5}s`,
+              animationDuration: `${15 + i * 2}s`
+            }}
+          />
+        ))}
+      </div>
       
       <div className="relative z-10 text-center max-w-4xl mx-auto px-6">
         <div className="animate-fade-in flex flex-col items-center">
@@ -22,43 +39,73 @@ const Hero = () => {
             <div className="absolute -inset-4 bg-accent-bright/20 rounded-full blur-xl animate-pulse"></div>
           </div>
           
-          <h1 className="text-6xl md:text-8xl font-bold text-white mb-6 tracking-tight font-orbitron">
-            Pulkiet <span className="text-gradient bg-clip-text text-transparent bg-gradient-to-r from-accent-bright to-purple-300">Ajmani</span>
+          <h1 className="text-6xl md:text-8xl font-bold text-white mb-6 tracking-tight font-orbitron animate-glow-pulse">
+            <TypewriterText 
+              text="Pulkiet " 
+              speed={150} 
+              className="text-white"
+              showCursor={false}
+            />
+            <span className="text-gradient">
+              <TypewriterText 
+                text="Ajmani" 
+                speed={150} 
+                delay={1000}
+                showCursor={false}
+              />
+            </span>
           </h1>
-          <p className="text-xl md:text-2xl text-white/80 mb-8 font-light font-orbitron">
-            Enthusiastic AI & ML Hardware Engineering Student
-          </p>
-          <p className="text-lg text-white/70 mb-12 max-w-2xl mx-auto leading-relaxed">
-            Pioneering next-generation intelligent systems through cutting-edge machine learning, neural architecture design, and advanced hardware acceleration. Passionate about revolutionizing AI compute infrastructure and big data analytics pipelines.
-          </p>
+          <div className="text-xl md:text-2xl text-cyan-400 mb-8 font-light font-orbitron text-neon">
+            <TypewriterText 
+              text="Computer Engineering • Machine Learning • Software Development"
+              speed={80}
+              delay={2500}
+            />
+          </div>
+          <div className="text-lg text-gray-300 mb-12 max-w-2xl mx-auto leading-relaxed">
+            <TypewriterText
+              text="Pioneering next-generation intelligent systems through cutting-edge machine learning, data science, and advanced software engineering. Building the future of AI-driven solutions."
+              speed={30}
+              delay={4000}
+              showCursor={false}
+            />
+          </div>
         </div>
         
         <div className="animate-fade-in-delay flex flex-wrap justify-center gap-4 mb-12">
-          <Button variant="outline" size="lg" className="glass-card hover:scale-105 transition-all duration-300">
+          <Button variant="outline" size="lg" className="neon-card hover:scale-105 transition-all duration-300 text-cyan-400 border-cyan-400/50 hover:bg-cyan-400/10">
             <Mail className="w-5 h-5 mr-2" />
             pulajmani@gmail.com
           </Button>
-          <Button variant="outline" size="lg" className="glass-card hover:scale-105 transition-all duration-300">
+          <Button variant="outline" size="lg" className="neon-card hover:scale-105 transition-all duration-300 text-pink-400 border-pink-400/50 hover:bg-pink-400/10">
             <Phone className="w-5 h-5 mr-2" />
             (416) 432-7632
           </Button>
         </div>
         
         <div className="animate-fade-in-delay-2 flex justify-center gap-6">
-          <Button size="lg" className="bg-white/10 hover:bg-white/20 border-white/20 hover:scale-105 transition-all duration-300">
+          <Button size="lg" className="bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 border-cyan-400/50 hover:scale-105 transition-all duration-300 text-black font-semibold">
             <Github className="w-5 h-5 mr-2" />
             PulkietAjmani
           </Button>
-          <Button size="lg" className="bg-accent-bright hover:bg-accent-bright/90 hover:scale-105 transition-all duration-300">
+          <Button size="lg" className="bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-500 hover:to-purple-500 hover:scale-105 transition-all duration-300 text-white font-semibold">
             <Linkedin className="w-5 h-5 mr-2" />
             Connect
           </Button>
         </div>
       </div>
       
-      {/* Floating elements */}
-      <div className="absolute top-20 left-10 w-20 h-20 bg-accent-bright/20 rounded-full blur-xl animate-float-slow"></div>
-      <div className="absolute bottom-20 right-10 w-32 h-32 bg-purple-500/20 rounded-full blur-xl animate-float-reverse"></div>
+      {/* Futuristic floating elements */}
+      <div className="absolute top-20 left-10 w-20 h-20 bg-cyan-400/20 rounded-full blur-xl animate-float-slow animate-glow-pulse"></div>
+      <div className="absolute top-40 right-20 w-16 h-16 bg-pink-400/20 rounded-full blur-xl animate-float animate-glow-pulse"></div>
+      <div className="absolute bottom-20 right-10 w-32 h-32 bg-purple-500/20 rounded-full blur-xl animate-float-reverse animate-glow-pulse"></div>
+      <div className="absolute bottom-40 left-20 w-24 h-24 bg-green-400/20 rounded-full blur-xl animate-float-slow animate-glow-pulse"></div>
+      
+      {/* Cyber scan lines */}
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute top-1/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent animate-cyber-scan"></div>
+        <div className="absolute top-3/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-pink-400/50 to-transparent animate-cyber-scan" style={{animationDelay: '1.5s'}}></div>
+      </div>
     </section>
   );
 };

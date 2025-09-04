@@ -6,17 +6,35 @@
 All colors MUST be HSL.
 */
 
-/* Custom Portfolio Design System */
+/* Futuristic Cyberpunk Design System */
 :root {
-  /* Portfolio specific colors */
-  --accent-bright: 210 100% 70%;
-  --gradient-primary: linear-gradient(135deg, hsl(220 70% 20%), hsl(280 70% 30%));
-  --gradient-secondary: linear-gradient(135deg, hsl(210 100% 70%), hsl(280 100% 80%));
+  /* Cyberpunk color palette */
+  --neon-cyan: 180 100% 50%;
+  --neon-pink: 320 100% 60%;
+  --neon-green: 120 100% 50%;
+  --neon-blue: 220 100% 60%;
+  --neon-purple: 280 100% 70%;
+  --electric-yellow: 60 100% 50%;
   
-  /* Glassmorphism effects */
-  --glass-bg: rgba(255, 255, 255, 0.05);
-  --glass-border: rgba(255, 255, 255, 0.1);
-  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  /* Primary colors */
+  --accent-bright: 180 100% 50%;
+  --secondary-bright: 320 100% 60%;
+  
+  /* Futuristic gradients */
+  --gradient-primary: linear-gradient(135deg, hsl(240 100% 5%), hsl(280 50% 10%), hsl(200 80% 8%));
+  --gradient-secondary: linear-gradient(135deg, hsl(180 100% 50%), hsl(280 100% 70%));
+  --gradient-neon: linear-gradient(135deg, hsl(180 100% 50%), hsl(320 100% 60%), hsl(280 100% 70%));
+  --gradient-cyber: linear-gradient(45deg, hsl(240 100% 5%), hsl(180 80% 20%), hsl(320 80% 20%));
+  
+  /* Advanced glassmorphism */
+  --glass-bg: rgba(0, 255, 255, 0.03);
+  --glass-border: rgba(0, 255, 255, 0.15);
+  --glass-shadow: 0 8px 32px rgba(0, 255, 255, 0.2);
+  --glass-glow: 0 0 20px rgba(0, 255, 255, 0.3);
+  
+  /* Neon effects */
+  --neon-glow: 0 0 5px currentColor, 0 0 10px currentColor, 0 0 15px currentColor;
+  --neon-text-shadow: 0 0 10px currentColor, 0 0 20px currentColor, 0 0 40px currentColor;
 }
 
 @layer base {
@@ -119,11 +137,35 @@ All colors MUST be HSL.
 
 @layer components {
   .glass-card {
-    @apply bg-white/5 backdrop-blur-lg border border-white/10 shadow-2xl;
+    @apply bg-black/20 backdrop-blur-xl border border-cyan-400/20 shadow-2xl;
+    box-shadow: var(--glass-glow), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+  
+  .neon-card {
+    @apply bg-black/30 backdrop-blur-xl border border-cyan-400/30;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3), inset 0 1px 0 rgba(0, 255, 255, 0.1);
   }
   
   .text-gradient {
-    @apply bg-gradient-to-r from-accent-bright to-purple-300 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-cyan-400 via-pink-400 to-purple-400 bg-clip-text text-transparent;
+  }
+  
+  .text-neon {
+    @apply text-cyan-400;
+    text-shadow: var(--neon-text-shadow);
+  }
+  
+  .cyber-grid {
+    background-image: 
+      linear-gradient(rgba(0, 255, 255, 0.1) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 255, 255, 0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+  
+  .hologram-effect {
+    background: linear-gradient(45deg, transparent 30%, rgba(0, 255, 255, 0.1) 50%, transparent 70%);
+    background-size: 200% 200%;
+    animation: hologram 3s ease-in-out infinite;
   }
 }
 
@@ -147,6 +189,22 @@ All colors MUST be HSL.
   .animate-fade-in-delay-2 {
     animation: fade-in 0.8s ease-out 0.4s both;
   }
+  
+  .animate-typewriter {
+    animation: typewriter 4s steps(40, end), blink-caret 0.75s step-end infinite;
+  }
+  
+  .animate-glow-pulse {
+    animation: glow-pulse 2s ease-in-out infinite alternate;
+  }
+  
+  .animate-cyber-scan {
+    animation: cyber-scan 3s ease-in-out infinite;
+  }
+  
+  .animate-matrix-rain {
+    animation: matrix-rain 20s linear infinite;
+  }
 }
 
 @keyframes float {
@@ -156,4 +214,39 @@ All colors MUST be HSL.
   50% {
     transform: translateY(-20px);
   }
+}
+
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent; }
+  50% { border-color: hsl(var(--neon-cyan)); }
+}
+
+@keyframes glow-pulse {
+  0% {
+    box-shadow: 0 0 5px rgba(0, 255, 255, 0.5), 0 0 10px rgba(0, 255, 255, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.8), 0 0 30px rgba(0, 255, 255, 0.5);
+  }
+}
+
+@keyframes cyber-scan {
+  0% { transform: translateX(-100%); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateX(100%); opacity: 0; }
+}
+
+@keyframes hologram {
+  0%, 100% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+}
+
+@keyframes matrix-rain {
+  0% { transform: translateY(-100vh); }
+  100% { transform: translateY(100vh); }
 }
