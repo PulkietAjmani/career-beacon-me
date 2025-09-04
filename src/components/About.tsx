@@ -19,7 +19,7 @@ const About = () => {
             <div className="text-blue-300 text-lg leading-relaxed space-y-4 font-mono">
               <p>
                 <TypewriterText
-                  text="i'm based in kingston studying computer engineering at queen's university."
+                  text="based in toronto studying computer engineering."
                   speed={30}
                   delay={2000}
                   showCursor={false}
@@ -28,7 +28,7 @@ const About = () => {
               
               <p>
                 <TypewriterText
-                  text="i've been building things with ml, automation, and data for a while now."
+                  text="building things with ml and data."
                   speed={25}
                   delay={3500}
                   showCursor={false}
@@ -37,7 +37,7 @@ const About = () => {
               
               <p>
                 <TypewriterText
-                  text="currently seeking internships in ai, data science, and software engineering."
+                  text="seeking internships in ai, data science, and machine learning."
                   speed={25}
                   delay={5000}
                   showCursor={true}
@@ -48,7 +48,7 @@ const About = () => {
             <div className="mt-8 p-4 bg-green-400/10 border border-green-400/30 rounded-lg">
               <p className="text-green-400 text-center font-mono phosphor-text">
                 <TypewriterText
-                  text="> status: open to work"
+                  text="> status: studying + seeking internship opportunities"
                   speed={40}
                   delay={7000}
                 />
