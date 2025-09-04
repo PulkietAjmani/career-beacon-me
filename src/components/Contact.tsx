@@ -39,10 +39,12 @@ const Contact = () => {
                 <span className="text-lg">(416) 432-7632</span>
               </div>
               <div className="flex flex-wrap justify-center gap-4 pt-4">
-                <Button variant="outline" size="lg" className="terminal-card hover:scale-105 transition-all duration-300 text-blue-400 border-blue-500/50 hover:bg-blue-500/10 font-mono">
-                  <Mail className="w-5 h-5 mr-2" />
-                  EMAIL_CONNECT
-                </Button>
+                <a href="mailto:pulajmani@gmail.com" className="inline-block">
+                  <Button variant="outline" size="lg" className="terminal-card hover:scale-105 transition-all duration-300 text-red-400 border-red-500/50 hover:bg-red-500/10 font-mono">
+                    <Mail className="w-5 h-5 mr-2" />
+                    ./gmail
+                  </Button>
+                </a>
                 <Button variant="outline" size="lg" className="terminal-card hover:scale-105 transition-all duration-300 text-green-400 border-green-500/50 hover:bg-green-500/10 font-mono">
                   <Phone className="w-5 h-5 mr-2" />
                   PHONE_LINK
