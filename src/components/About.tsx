@@ -28,7 +28,7 @@ const About = () => {
               
               <p>
                 <TypewriterText
-                  text="building things with ml and data."
+                  text="building."
                   speed={25}
                   delay={3500}
                   showCursor={false}
