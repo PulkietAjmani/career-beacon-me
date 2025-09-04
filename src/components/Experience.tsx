@@ -1,5 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import TypewriterText from "./TypewriterText";
 
 const experiences = [
   {
@@ -56,9 +57,20 @@ const Experience = () => {
     <section className="py-20 px-6 relative">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-slate-800 mb-6 font-playfair">Professional Experience</h2>
+          <h2 className="text-5xl font-bold text-slate-800 mb-6 font-playfair">
+            <TypewriterText 
+              text="Professional Experience"
+              speed={80}
+              delay={500}
+            />
+          </h2>
           <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-            Building innovative solutions through data science, software engineering, and ML development
+            <TypewriterText
+              text="Building innovative solutions through data science, software engineering, and ML development"
+              speed={40}
+              delay={2000}
+              showCursor={false}
+            />
           </p>
         </div>
         
@@ -94,9 +106,20 @@ const Experience = () => {
         </div>
 
         <div className="text-center mb-12">
-          <h3 className="text-4xl font-bold text-slate-800 mb-6 font-playfair">Extracurricular Experience</h3>
+          <h3 className="text-4xl font-bold text-slate-800 mb-6 font-playfair">
+            <TypewriterText 
+              text="Extracurricular Experience"
+              speed={80}
+              delay={1000}
+            />
+          </h3>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Leadership and technical roles in competitive engineering teams
+            <TypewriterText
+              text="Leadership and technical roles in competitive engineering teams"
+              speed={40}
+              delay={2500}
+              showCursor={false}
+            />
           </p>
         </div>
 

@@ -2,6 +2,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ExternalLink, Github } from "lucide-react";
+import TypewriterText from "./TypewriterText";
 
 const projects = [
   {
@@ -47,9 +48,20 @@ const Projects = () => {
     <section className="py-20 px-6 relative bg-black/5">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-slate-800 mb-6 font-playfair">Projects & Open Source Experience</h2>
+          <h2 className="text-5xl font-bold text-slate-800 mb-6 font-playfair">
+            <TypewriterText 
+              text="Projects & Open Source Experience"
+              speed={80}
+              delay={500}
+            />
+          </h2>
           <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-            Innovative solutions combining machine learning, IoT, and full-stack development
+            <TypewriterText
+              text="Innovative solutions combining machine learning, IoT, and full-stack development"
+              speed={40}
+              delay={2500}
+              showCursor={false}
+            />
           </p>
         </div>
         
