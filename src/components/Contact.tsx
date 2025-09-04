@@ -57,7 +57,7 @@ const Contact = () => {
         </div>
         
         <div className="text-blue-300 font-mono mb-8 leading-relaxed">
-          <p>Thanks for checking out my portfolio. I appreciate your time, and I hope we get the chance to connect or collaborate soon!</p>
+          <p>Grateful for your time in exploring my portfolio. I'm excited about future opportunities to connect, share ideas, and create meaningful impact together.</p>
         </div>
         
         <div className="text-green-400 font-mono text-2xl phosphor-text">
