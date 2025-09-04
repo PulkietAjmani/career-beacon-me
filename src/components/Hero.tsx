@@ -39,21 +39,13 @@ const Hero = () => {
             <div className="absolute -inset-4 bg-blue-400/10 rounded-lg blur-xl animate-terminal-glow"></div>
           </div>
           
-          <h1 className="text-6xl md:text-8xl font-bold text-blue-400 mb-6 tracking-tight font-mono terminal-glow">
+          <h1 className="text-6xl md:text-8xl font-bold text-green-400 mb-6 tracking-tight font-mono terminal-glow phosphor-text">
             <TypewriterText 
-              text="> PULKIET " 
+              text="> AJMANI" 
               speed={150} 
-              className="text-blue-400"
-              showCursor={false}
+              className="text-green-400"
+              showCursor={true}
             />
-            <span className="text-green-400 phosphor-text">
-              <TypewriterText 
-                text="AJMANI" 
-                speed={150} 
-                delay={1200}
-                showCursor={false}
-              />
-            </span>
           </h1>
           <div className="text-xl md:text-2xl text-blue-300 mb-8 font-mono terminal-text">
             <TypewriterText 
