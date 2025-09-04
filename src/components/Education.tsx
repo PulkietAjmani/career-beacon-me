@@ -52,7 +52,7 @@ const Education = () => {
               <h4 className="text-blue-300 font-mono font-bold mb-4 text-lg">// Coursework:</h4>
               <div className="flex items-center text-blue-300 font-mono">
                 <span className="text-green-400 mr-3 font-mono">&gt;</span>
-                Object Oriented Programming, Data Structures & Algorithms, Data Science, Distributed Systems, Computer Architecture, Microprocessor Systems, Operating Systems, Computer Networks, Database Management Systems, Digital Systems
+                Data Structures & Algorithms, Machine Learning, Distributed Systems, Computer Networks, Database Systems
               </div>
             </div>
           </div>

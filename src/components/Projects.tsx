@@ -10,10 +10,10 @@ const projects = [
     duration: "Jan 2025 – Apr 2025", 
     role: "Machine Learning Engineer",
     location: "Kingston, ON",
-    description: "motion classification system with 100% accuracy detecting walking vs jumping",
-    technologies: ["Python", "PyQt5", "Pandas", "Scikit-learn", "Phyphox", "Machine Learning"],
+    description: "motion classification system with 100% accuracy",
+    technologies: ["Python", "PyQt5", "Scikit-learn", "Machine Learning"],
     highlights: [
-      "built statistical features and noise reduction for time-series data, created python/pyqt5 desktop app for real-time predictions"
+      "built statistical features for time-series data, created desktop app for real-time predictions"
     ]
   },
   {
@@ -21,21 +21,21 @@ const projects = [
     duration: "Sept 2024 – Dec 2024",
     role: "Machine Learning Engineer", 
     location: "Kingston, ON",
-    description: "real-time door monitoring app with arduino sensors reducing unauthorized entries by 40%",
-    technologies: ["React Native", "C++", "Java", "Arduino", "PIR Sensors", "Wi-Fi", "SQL"],
+    description: "real-time door monitoring app with arduino sensors",
+    technologies: ["React Native", "C++", "Arduino", "SQL"],
     highlights: [
-      "integrated pir sensors with react native, c++, java, built sql models for real-time alerts and tracking"
+      "integrated pir sensors with react native, built sql models for real-time alerts"
     ]
   },
   {
-    title: "Queen's O-Week Administration Software (ESSDEV)",
+    title: "Queen's O-Week Administration Software",
     duration: "Jan 2024 – Apr 2024",
-    role: "Software Engineer, ML",
+    role: "Software Engineer",
     location: "Kingston, ON",
-    description: "o-week management api for 800+ profiles reducing scheduling errors by 93%",
-    technologies: ["Power Automate", "VBA", "SQL", "REST API", "Process Automation"],
+    description: "o-week management api for 800+ profiles",
+    technologies: ["Power Automate", "VBA", "SQL", "REST API"],
     highlights: [
-      "used power automate, vba, sql improving efficiency by 70%, automated user management and scheduling system"
+      "automated user management and scheduling system improving efficiency by 70%"
     ]
   }
 ];

@@ -9,7 +9,7 @@ const experiences = [
     duration: "May 2025 – Aug 2025",
     location: "Toronto, ON",
     highlights: [
-      "built employee document automation platform with python (300+ docs, 95% less manual work), deployed kubernetes/docker workflows reducing rollout time by 30%, created power bi dashboards automating 90% of fiscal reporting"
+      "built employee document automation platform with python, deployed kubernetes/docker workflows, created power bi dashboards"
     ]
   },
   {
@@ -18,7 +18,7 @@ const experiences = [
     duration: "May 2024 – Aug 2024",
     location: "Toronto, ON",
     highlights: [
-      "analyzed datasets with sql improving camp experience (15% better feedback), built tableau dashboards increasing resource efficiency by 20%, processed 350+ customer feedback using aws automation"
+      "analyzed datasets with sql, built tableau dashboards, processed customer feedback using aws automation"
     ]
   }
 ];
@@ -30,7 +30,7 @@ const extracurricularExperiences = [
     duration: "Sept 2024 – Apr 2025",
     location: "Kingston, ON",
     highlights: [
-      "built real-time robot navigation software in rust, c++, python, integrated opencv for object detection and autonomous movement"
+      "built real-time robot navigation software in rust, c++, python"
     ]
   },
   {
@@ -39,7 +39,7 @@ const extracurricularExperiences = [
     duration: "Sept 2023 – Apr 2024",
     location: "Kingston, ON",
     highlights: [
-      "built hyperloop pod control algorithms improving efficiency by 20%, used python/matlab for controls, solidworks/ansys for simulation"
+      "built hyperloop pod control algorithms using python/matlab"
     ]
   }
 ];
