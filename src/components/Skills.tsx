@@ -53,9 +53,9 @@ const Skills = () => {
   return (
     <section className="py-20 px-6 relative">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-5xl font-bold text-center text-slate-800 mb-16 font-playfair">
+        <h2 className="text-5xl font-bold text-center text-blue-400 mb-16 font-mono terminal-glow">
           <TypewriterText 
-            text="Technical Skills"
+            text="> SKILLS.json"
             speed={100}
             delay={500}
           />
@@ -64,9 +64,9 @@ const Skills = () => {
         <div className="space-y-12">
           {skillCategories.map((category, categoryIndex) => (
             <div key={categoryIndex} className="animate-fade-in-delay">
-              <h3 className="text-3xl font-bold text-cyan-400 mb-8 text-center font-orbitron text-neon">
+              <h3 className="text-3xl font-bold text-green-400 mb-8 text-center font-mono phosphor-text">
                 <TypewriterText 
-                  text={category.category}
+                  text={`// ${category.category}`}
                   speed={60}
                   delay={1500 + categoryIndex * 1000}
                   showCursor={false}
@@ -75,23 +75,23 @@ const Skills = () => {
               
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {category.skills.map((skill, index) => (
-                  <Card key={index} className="neon-card hover:scale-[1.02] transition-all duration-500 animate-glow-pulse">
-                    <CardContent className="p-6">
+                  <div key={index} className="terminal-card hover:scale-[1.02] transition-all duration-500 animate-terminal-glow">
+                    <div className="p-6">
                       <div className="flex justify-between items-center mb-4">
-                        <h4 className="text-lg font-semibold text-white">{skill.name}</h4>
-                        <span className="text-sm text-cyan-400 font-medium">{skill.level}%</span>
+                        <h4 className="text-lg font-mono text-blue-300">{skill.name}</h4>
+                        <span className="text-sm text-green-400 font-mono phosphor-text">{skill.level}%</span>
                       </div>
                       
-                      <div className="w-full bg-gray-800 rounded-full h-3 overflow-hidden border border-cyan-400/20">
+                      <div className="w-full bg-gray-900 rounded-sm h-2 overflow-hidden border border-blue-500/30">
                         <div 
-                          className="h-full bg-gradient-to-r from-cyan-400 via-pink-400 to-purple-400 rounded-full transition-all duration-1000 ease-out relative"
+                          className="h-full bg-gradient-to-r from-blue-400 to-green-400 rounded-sm transition-all duration-1000 ease-out relative"
                           style={{ width: `${skill.level}%` }}
                         >
-                          <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 via-pink-400 to-purple-400 opacity-50 blur-sm"></div>
+                          <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-green-400 opacity-50 blur-sm"></div>
                         </div>
                       </div>
-                    </CardContent>
-                  </Card>
+                    </div>
+                  </div>
                 ))}
               </div>
             </div>

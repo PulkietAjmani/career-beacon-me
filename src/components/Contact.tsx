@@ -7,19 +7,19 @@ import TypewriterText from "./TypewriterText";
 
 const Contact = () => {
   return (
-    <section className="py-20 px-6 relative">
+    <section id="contact" className="py-20 px-6 relative">
       <div className="max-w-4xl mx-auto text-center">
         <div className="animate-fade-in">
-          <h2 className="text-5xl font-bold text-slate-800 mb-8 font-playfair">
+          <h2 className="text-5xl font-bold text-blue-400 mb-8 font-mono terminal-glow">
             <TypewriterText 
-              text="Let's Connect"
+              text="> CONTACT.sh"
               speed={100}
               delay={500}
             />
           </h2>
-          <p className="text-xl text-slate-600 mb-12 max-w-2xl mx-auto">
+          <p className="text-lg text-blue-300 mb-12 max-w-2xl mx-auto font-mono">
             <TypewriterText
-              text="Ready to build innovative solutions together? Let's discuss your next project."
+              text="// Ready to establish connection and build innovative solutions..."
               speed={40}
               delay={1500}
               showCursor={false}
@@ -27,30 +27,35 @@ const Contact = () => {
           </p>
         </div>
         
-        <Card className="neon-card animate-fade-in-delay max-w-2xl mx-auto">
-          <CardContent className="p-8">
+        <div className="terminal-card animate-fade-in-delay max-w-2xl mx-auto">
+          <div className="p-8">
             <div className="space-y-6">
-              <div className="flex items-center justify-center gap-4 text-cyan-400">
+              <div className="flex items-center justify-center gap-4 text-blue-400 font-mono">
                 <Mail className="w-6 h-6" />
-                <span className="text-lg font-medium">pulajmani@gmail.com</span>
+                <span className="text-lg">pulajmani@gmail.com</span>
               </div>
-              <div className="flex items-center justify-center gap-4 text-pink-400">
+              <div className="flex items-center justify-center gap-4 text-green-400 font-mono phosphor-text">
                 <Phone className="w-6 h-6" />
-                <span className="text-lg font-medium">(416) 432-7632</span>
+                <span className="text-lg">(416) 432-7632</span>
               </div>
               <div className="flex justify-center gap-6 pt-4">
-                <Button size="lg" className="bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-black font-semibold">
+                <Button size="lg" className="bg-blue-600/80 hover:bg-blue-600 border-blue-400/50 hover:scale-105 transition-all duration-300 text-white font-mono terminal-border">
                   <Github className="w-5 h-5 mr-2" />
-                  GitHub
+                  ./github
                 </Button>
-                <Button size="lg" className="bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-500 hover:to-purple-500 text-white font-semibold">
+                <Button size="lg" className="bg-green-600/80 hover:bg-green-600 hover:scale-105 transition-all duration-300 text-white font-mono terminal-border">
                   <Linkedin className="w-5 h-5 mr-2" />
-                  LinkedIn
+                  ./linkedin
                 </Button>
               </div>
             </div>
-          </CardContent>
-        </Card>
+          </div>
+        </div>
+        
+        <div className="mt-8 text-green-400 font-mono text-sm phosphor-text">
+          <div>CONNECTION_STATUS: READY</div>
+          <div>RESPONSE_TIME: &lt; 24h</div>
+        </div>
       </div>
     </section>
   );

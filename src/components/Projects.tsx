@@ -45,19 +45,19 @@ const projects = [
 
 const Projects = () => {
   return (
-    <section className="py-20 px-6 relative bg-black/5">
+    <section id="projects" className="py-20 px-6 relative bg-black/5">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-slate-800 mb-6 font-playfair">
+          <h2 className="text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
             <TypewriterText 
-              text="Projects & Open Source Experience"
+              text="> PROJECTS.dir"
               speed={80}
               delay={500}
             />
           </h2>
-          <p className="text-xl text-slate-600 max-w-2xl mx-auto">
+          <p className="text-lg text-blue-300 max-w-2xl mx-auto font-mono">
             <TypewriterText
-              text="Innovative solutions combining machine learning, IoT, and full-stack development"
+              text="// Listing innovative ML, IoT, and software solutions..."
               speed={40}
               delay={2500}
               showCursor={false}
@@ -67,47 +67,45 @@ const Projects = () => {
         
         <div className="space-y-8">
           {projects.map((project, index) => (
-            <Card key={index} className="neon-card hover:scale-[1.02] transition-all duration-500 animate-fade-in-delay">
-              <CardHeader>
-                <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
+            <div key={index} className="terminal-card hover:scale-[1.02] transition-all duration-500 animate-fade-in-delay">
+              <div className="p-6">
+                <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-4">
                   <div className="flex-1">
-                    <CardTitle className="text-2xl text-white mb-2">{project.title}</CardTitle>
-                    <p className="text-purple-400 text-lg font-semibold mb-2">{project.role}</p>
-                    <p className="text-gray-300 leading-relaxed mb-4">{project.description}</p>
+                    <h3 className="text-2xl text-green-400 mb-2 font-mono phosphor-text">{project.title}</h3>
+                    <p className="text-blue-400 text-lg font-mono mb-2 terminal-glow">{project.role}</p>
+                    <p className="text-blue-300 leading-relaxed mb-4 font-mono">{project.description}</p>
                   </div>
                   <div className="text-right">
-                    <Badge className="bg-purple-400/20 text-purple-400 border-purple-400/30 mb-2">
+                    <div className="bg-green-500/20 text-green-300 border border-green-500/30 px-3 py-1 rounded text-sm font-mono mb-2">
                       {project.duration}
-                    </Badge>
-                    <p className="text-gray-400 text-sm">{project.location}</p>
+                    </div>
+                    <p className="text-blue-200 text-sm font-mono">{project.location}</p>
                   </div>
                 </div>
-              </CardHeader>
-              <CardContent>
+                
                 <div className="space-y-4">
                   <ul className="space-y-3">
                     {project.highlights.map((highlight, idx) => (
-                      <li key={idx} className="text-gray-300 leading-relaxed flex items-start">
-                        <span className="w-2 h-2 bg-purple-400 rounded-full mt-2 mr-3 flex-shrink-0 animate-glow-pulse"></span>
+                      <li key={idx} className="text-blue-300 leading-relaxed flex items-start font-mono">
+                        <span className="text-green-400 mr-3 flex-shrink-0 font-mono">&gt;</span>
                         {highlight}
                       </li>
                     ))}
                   </ul>
                   
-                  <div className="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
+                  <div className="flex flex-wrap gap-2 pt-4 border-t border-blue-500/30">
                     {project.technologies.map((tech, techIdx) => (
-                      <Badge 
+                      <div 
                         key={techIdx} 
-                        variant="outline" 
-                        className="bg-gray-800/50 text-cyan-400 border-cyan-400/30 hover:bg-cyan-400/10 transition-colors"
+                        className="bg-blue-900/30 text-blue-300 border border-blue-500/30 px-2 py-1 rounded text-xs font-mono hover:bg-blue-500/10 transition-colors"
                       >
                         {tech}
-                      </Badge>
+                      </div>
                     ))}
                   </div>
                 </div>
-              </CardContent>
-            </Card>
+              </div>
+            </div>
           ))}
         </div>
       </div>

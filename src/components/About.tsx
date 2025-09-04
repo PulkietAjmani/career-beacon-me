@@ -1,23 +1,22 @@
-import { Card, CardContent } from "@/components/ui/card";
 import TypewriterText from "./TypewriterText";
 
 const About = () => {
   return (
-    <section className="py-20 px-6 relative">
+    <section id="about" className="py-20 px-6 relative">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-slate-800 mb-6 font-playfair">
+          <h2 className="text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
             <TypewriterText 
-              text="✨ About Me"
+              text="> ABOUT_ME.exe"
               speed={100}
               delay={500}
             />
           </h2>
         </div>
         
-        <Card className="neon-card animate-fade-in-delay">
-          <CardContent className="p-8 space-y-6">
-            <div className="text-gray-300 text-lg leading-relaxed space-y-4">
+        <div className="terminal-card animate-fade-in-delay">
+          <div className="p-8 space-y-6">
+            <div className="text-blue-300 text-lg leading-relaxed space-y-4 font-mono">
               <p>
                 <TypewriterText
                   text="Hi, I'm Pulkiet Ajmani — an engineering student passionate about data science, artificial intelligence, and innovative technologies that drive real-world impact."
@@ -64,17 +63,17 @@ const About = () => {
               </p>
             </div>
             
-            <div className="mt-8 p-4 bg-cyan-400/10 border border-cyan-400/20 rounded-lg">
-              <p className="text-cyan-400 text-center font-medium">
+            <div className="mt-8 p-4 bg-green-400/10 border border-green-400/30 rounded-lg">
+              <p className="text-green-400 text-center font-mono phosphor-text">
                 <TypewriterText
-                  text="🚀 Actively seeking internship opportunities in AI, Data Science, and Software Engineering"
+                  text="🚀 STATUS: SEEKING INTERNSHIPS IN AI, DATA SCIENCE, & SOFTWARE ENGINEERING"
                   speed={40}
                   delay={15000}
                 />
               </p>
             </div>
-          </CardContent>
-        </Card>
+          </div>
+        </div>
       </div>
     </section>
   );

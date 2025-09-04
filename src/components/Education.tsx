@@ -5,19 +5,19 @@ import { GraduationCap, Calendar, MapPin } from "lucide-react";
 
 const Education = () => {
   return (
-    <section className="py-20 px-6 relative bg-gradient-to-b from-primary/10 to-transparent">
+    <section id="education" className="py-20 px-6 relative">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-slate-800 mb-6 font-playfair">
+          <h2 className="text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
             <TypewriterText 
-              text="Education"
+              text="> EDUCATION.config"
               speed={100}
               delay={500}
             />
           </h2>
-          <p className="text-xl text-slate-600 max-w-2xl mx-auto">
+          <p className="text-lg text-blue-300 max-w-2xl mx-auto font-mono">
             <TypewriterText
-              text="Building foundation in Computer Engineering and Business fundamentals"
+              text="// Initializing Computer Engineering & Business modules..."
               speed={40}
               delay={1500}
               showCursor={false}
@@ -26,54 +26,52 @@ const Education = () => {
         </div>
         
         <div className="space-y-8">
-        <Card className="neon-card hover:scale-[1.02] transition-all duration-500 animate-fade-in-delay">
-          <CardHeader>
+        <div className="terminal-card hover:scale-[1.02] transition-all duration-500 animate-fade-in-delay">
+          <div className="p-6">
             <div className="flex items-center mb-4">
-              <GraduationCap className="w-8 h-8 text-cyan-400 mr-4" />
+              <GraduationCap className="w-8 h-8 text-blue-400 mr-4 terminal-glow" />
               <div>
-                <CardTitle className="text-2xl text-white mb-2">Queen's University</CardTitle>
-                <p className="text-xl text-cyan-400 font-semibold">Bachelor of Applied Science in Computer Engineering</p>
-                <p className="text-lg text-pink-400 font-medium mt-1">Certificate in Business - Smith School of Business</p>
+                <h3 className="text-2xl text-blue-400 mb-2 font-mono terminal-glow">Queen's University</h3>
+                <p className="text-lg text-green-400 font-mono phosphor-text">Bachelor of Applied Science in Computer Engineering</p>
+                <p className="text-md text-green-300 font-mono mt-1">Certificate in Business - Smith School of Business</p>
               </div>
             </div>
             
             <div className="flex flex-wrap gap-4 mt-6">
-              <Badge className="bg-cyan-400/20 text-cyan-400 border-cyan-400/30 flex items-center">
+              <div className="bg-blue-500/20 text-blue-300 border border-blue-500/30 px-3 py-1 rounded text-sm font-mono flex items-center">
                 <Calendar className="w-4 h-4 mr-2" />
                 Sep 2023 – Apr 2027
-              </Badge>
-                <Badge className="bg-pink-400/20 text-pink-400 border-pink-400/30 flex items-center">
-                  <MapPin className="w-4 h-4 mr-2" />
-                  Kingston, ON
-                </Badge>
               </div>
-            </CardHeader>
+              <div className="bg-green-500/20 text-green-300 border border-green-500/30 px-3 py-1 rounded text-sm font-mono flex items-center">
+                <MapPin className="w-4 h-4 mr-2" />
+                Kingston, ON
+              </div>
+            </div>
             
-            <CardContent>
-              <div className="mb-6">
-                <h4 className="text-white font-bold mb-4 text-lg">Coursework:</h4>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                  {[
-                    "Object Oriented Programming",
-                    "Data Structures & Algorithms", 
-                    "Data Science",
-                    "Distributed Systems",
-                    "Computer Architecture",
-                    "Microprocessor Systems",
-                    "Operating Systems",
-                    "Computer Networks",
-                    "Database Management Systems",
-                    "Digital Systems"
-                  ].map((course, index) => (
-                    <div key={index} className="flex items-center text-gray-300">
-                      <span className="w-2 h-2 bg-cyan-400 rounded-full mr-3 animate-glow-pulse"></span>
-                      {course}
-                    </div>
-                  ))}
-                </div>
+            <div className="mt-6">
+              <h4 className="text-blue-300 font-mono font-bold mb-4 text-lg">// Coursework:</h4>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                {[
+                  "Object Oriented Programming",
+                  "Data Structures & Algorithms", 
+                  "Data Science",
+                  "Distributed Systems",
+                  "Computer Architecture",
+                  "Microprocessor Systems",
+                  "Operating Systems",
+                  "Computer Networks",
+                  "Database Management Systems",
+                  "Digital Systems"
+                ].map((course, index) => (
+                  <div key={index} className="flex items-center text-blue-300 font-mono">
+                    <span className="text-green-400 mr-3 font-mono">&gt;</span>
+                    {course}
+                  </div>
+                ))}
               </div>
-          </CardContent>
-        </Card>
+            </div>
+          </div>
+        </div>
         </div>
       </div>
     </section>

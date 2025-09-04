@@ -4,22 +4,22 @@ import TypewriterText from "./TypewriterText";
 
 const Hero = () => {
   return (
-    <section className="min-h-screen flex items-center justify-center relative overflow-hidden cyber-grid">
-      {/* Futuristic animated background */}
-      <div className="absolute inset-0 bg-gradient-primary"></div>
-      <div className="absolute inset-0 bg-gradient-cyber opacity-80"></div>
+    <div id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden computer-grid">
+      {/* Computer terminal background */}
+      <div className="absolute inset-0 bg-gradient-terminal"></div>
       
-      {/* Matrix rain effect */}
+      {/* Scanning line effect */}
+      <div className="absolute top-0 left-0 w-full h-px bg-blue-400/50 animate-scan-line"></div>
+      
+      {/* Grid overlay */}
       <div className="absolute inset-0 opacity-10">
-        {[...Array(20)].map((_, i) => (
+        {[...Array(10)].map((_, i) => (
           <div
             key={i}
-            className={`absolute w-px bg-gradient-to-b from-cyan-400 to-transparent animate-matrix-rain`}
+            className={`absolute w-px bg-gradient-to-b from-blue-400/30 to-transparent`}
             style={{
-              left: `${i * 5}%`,
-              height: '100px',
-              animationDelay: `${i * 0.5}s`,
-              animationDuration: `${15 + i * 2}s`
+              left: `${i * 10}%`,
+              height: '100%',
             }}
           />
         ))}
@@ -27,86 +27,86 @@ const Hero = () => {
       
       <div className="relative z-10 text-center max-w-4xl mx-auto px-6">
         <div className="animate-fade-in flex flex-col items-center">
-          {/* Profile Image */}
+          {/* Profile Image with terminal border */}
           <div className="mb-8 relative">
-            <div className="w-48 h-48 rounded-full overflow-hidden border-4 border-accent-bright/50 shadow-2xl hover:scale-105 transition-transform duration-300">
+            <div className="w-48 h-48 rounded-lg overflow-hidden terminal-border shadow-2xl hover:scale-105 transition-transform duration-300">
               <img 
                 src="/lovable-uploads/315ce1a0-ad8b-4f07-8ef0-734438617d82.png" 
-                alt="Pulkiet Ajmani - AI/ML Hardware Engineering Student" 
+                alt="Pulkiet Ajmani - Computer Engineering Student" 
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="absolute -inset-4 bg-accent-bright/20 rounded-full blur-xl animate-pulse"></div>
+            <div className="absolute -inset-4 bg-blue-400/10 rounded-lg blur-xl animate-terminal-glow"></div>
           </div>
           
-          <h1 className="text-6xl md:text-8xl font-bold text-white mb-6 tracking-tight font-orbitron animate-glow-pulse">
+          <h1 className="text-6xl md:text-8xl font-bold text-blue-400 mb-6 tracking-tight font-mono terminal-glow">
             <TypewriterText 
-              text="Pulkiet " 
+              text="> PULKIET " 
               speed={150} 
-              className="text-white"
+              className="text-blue-400"
               showCursor={false}
             />
-            <span className="text-gradient">
+            <span className="text-green-400 phosphor-text">
               <TypewriterText 
-                text="Ajmani" 
+                text="AJMANI" 
                 speed={150} 
-                delay={1000}
+                delay={1200}
                 showCursor={false}
               />
             </span>
           </h1>
-          <div className="text-xl md:text-2xl text-cyan-400 mb-8 font-light font-orbitron text-neon">
+          <div className="text-xl md:text-2xl text-blue-300 mb-8 font-mono terminal-text">
             <TypewriterText 
-              text="Computer Engineering • Machine Learning • Software Development"
-              speed={80}
-              delay={2500}
+              text="$ ./execute computer_engineer.sh --specialization=ML,AI,SOFTWARE"
+              speed={60}
+              delay={2800}
             />
           </div>
-          <div className="text-lg text-gray-300 mb-12 max-w-2xl mx-auto leading-relaxed">
+          <div className="text-lg text-blue-200 mb-12 max-w-2xl mx-auto leading-relaxed font-mono">
             <TypewriterText
-              text="Pioneering next-generation intelligent systems through cutting-edge machine learning, data science, and advanced software engineering. Building the future of AI-driven solutions."
-              speed={30}
-              delay={4000}
+              text="System initializing... Loading expertise in machine learning algorithms, data processing pipelines, and next-generation software architectures."
+              speed={40}
+              delay={5000}
               showCursor={false}
             />
           </div>
         </div>
         
         <div className="animate-fade-in-delay flex flex-wrap justify-center gap-4 mb-12">
-          <Button variant="outline" size="lg" className="neon-card hover:scale-105 transition-all duration-300 text-cyan-400 border-cyan-400/50 hover:bg-cyan-400/10">
+          <Button variant="outline" size="lg" className="terminal-card hover:scale-105 transition-all duration-300 text-blue-400 border-blue-500/50 hover:bg-blue-500/10 font-mono">
             <Mail className="w-5 h-5 mr-2" />
-            pulajmani@gmail.com
+            EMAIL_CONNECT
           </Button>
-          <Button variant="outline" size="lg" className="neon-card hover:scale-105 transition-all duration-300 text-pink-400 border-pink-400/50 hover:bg-pink-400/10">
+          <Button variant="outline" size="lg" className="terminal-card hover:scale-105 transition-all duration-300 text-green-400 border-green-500/50 hover:bg-green-500/10 font-mono">
             <Phone className="w-5 h-5 mr-2" />
-            (416) 432-7632
+            PHONE_LINK
           </Button>
         </div>
         
         <div className="animate-fade-in-delay-2 flex justify-center gap-6">
-          <Button size="lg" className="bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 border-cyan-400/50 hover:scale-105 transition-all duration-300 text-black font-semibold">
+          <Button size="lg" className="bg-blue-600/80 hover:bg-blue-600 border-blue-400/50 hover:scale-105 transition-all duration-300 text-white font-mono terminal-border">
             <Github className="w-5 h-5 mr-2" />
-            PulkietAjmani
+            ./github
           </Button>
-          <Button size="lg" className="bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-500 hover:to-purple-500 hover:scale-105 transition-all duration-300 text-white font-semibold">
+          <Button size="lg" className="bg-green-600/80 hover:bg-green-600 hover:scale-105 transition-all duration-300 text-white font-mono terminal-border">
             <Linkedin className="w-5 h-5 mr-2" />
-            Connect
+            ./linkedin
           </Button>
         </div>
       </div>
       
-      {/* Futuristic floating elements */}
-      <div className="absolute top-20 left-10 w-20 h-20 bg-cyan-400/20 rounded-full blur-xl animate-float-slow animate-glow-pulse"></div>
-      <div className="absolute top-40 right-20 w-16 h-16 bg-pink-400/20 rounded-full blur-xl animate-float animate-glow-pulse"></div>
-      <div className="absolute bottom-20 right-10 w-32 h-32 bg-purple-500/20 rounded-full blur-xl animate-float-reverse animate-glow-pulse"></div>
-      <div className="absolute bottom-40 left-20 w-24 h-24 bg-green-400/20 rounded-full blur-xl animate-float-slow animate-glow-pulse"></div>
-      
-      {/* Cyber scan lines */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent animate-cyber-scan"></div>
-        <div className="absolute top-3/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-pink-400/50 to-transparent animate-cyber-scan" style={{animationDelay: '1.5s'}}></div>
+      {/* Terminal status indicators */}
+      <div className="absolute bottom-4 left-4 text-green-400 font-mono text-sm phosphor-text">
+        <div>STATUS: ONLINE</div>
+        <div>UPTIME: {new Date().toLocaleTimeString()}</div>
       </div>
-    </section>
+      
+      {/* System info */}
+      <div className="absolute bottom-4 right-4 text-blue-400 font-mono text-sm terminal-text">
+        <div>SYS: PORTFOLIO_v2.0</div>
+        <div>USER: pulkiet@system</div>
+      </div>
+    </div>
   );
 };
 
