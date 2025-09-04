@@ -11,71 +11,57 @@ const Contact = () => {
       <div className="max-w-4xl mx-auto text-center">
         <div className="animate-fade-in">
           <h2 className="text-5xl font-bold text-blue-400 mb-8 font-mono terminal-glow">
-            <TypewriterText 
-              text="> CONTACT.sh"
-              speed={100}
-              delay={500}
-            />
+            Let's Connect
           </h2>
-          <p className="text-lg text-blue-300 mb-12 max-w-2xl mx-auto font-mono">
-            <TypewriterText
-              text="// Ready to establish connection and build innovative solutions..."
-              speed={40}
-              delay={1500}
-              showCursor={false}
-            />
+          <p className="text-lg text-blue-300 mb-12 max-w-2xl mx-auto font-mono leading-relaxed">
+            I'm always interested in new opportunities, collaborations, and interesting conversations. Feel free to reach out if you'd like to chat!
           </p>
         </div>
         
-        <div className="terminal-card animate-fade-in-delay max-w-2xl mx-auto">
-          <div className="p-8">
-            <div className="space-y-6">
-              <div className="flex items-center justify-center gap-4 text-blue-400 font-mono">
-                <Mail className="w-6 h-6" />
-                <span className="text-lg">pulajmani@gmail.com</span>
-              </div>
-              <div className="flex items-center justify-center gap-4 text-green-400 font-mono phosphor-text">
-                <Phone className="w-6 h-6" />
-                <span className="text-lg">(416) 432-7632</span>
-              </div>
-              <div className="flex flex-wrap justify-center gap-4 pt-4">
-                <a href="mailto:pulajmani@gmail.com" className="inline-block">
-                  <Button variant="outline" size="lg" className="terminal-card hover:scale-105 transition-all duration-300 text-red-400 border-red-500/50 hover:bg-red-500/10 font-mono">
-                    <Mail className="w-5 h-5 mr-2" />
-                    ./gmail
-                  </Button>
-                </a>
-                <Button variant="outline" size="lg" className="terminal-card hover:scale-105 transition-all duration-300 text-green-400 border-green-500/50 hover:bg-green-500/10 font-mono">
-                  <Phone className="w-5 h-5 mr-2" />
-                  PHONE_LINK
-                </Button>
-              </div>
-              
-              <div className="flex flex-wrap justify-center gap-4 pt-4">
-                <Button size="lg" className="bg-blue-600/80 hover:bg-blue-600 border-blue-400/50 hover:scale-105 transition-all duration-300 text-white font-mono terminal-border">
-                  <Github className="w-5 h-5 mr-2" />
-                  ./github
-                </Button>
-                <Button size="lg" className="bg-green-600/80 hover:bg-green-600 hover:scale-105 transition-all duration-300 text-white font-mono terminal-border">
-                  <Linkedin className="w-5 h-5 mr-2" />
-                  ./linkedin
-                </Button>
-                <Button size="lg" className="bg-purple-600/80 hover:bg-purple-600 hover:scale-105 transition-all duration-300 text-white font-mono terminal-border">
-                  <FileText className="w-5 h-5 mr-2" />
-                  ./resume
-                </Button>
-                <Button size="lg" className="bg-gray-600/80 hover:bg-gray-600 hover:scale-105 transition-all duration-300 text-white font-mono terminal-border">
-                  <Twitter className="w-5 h-5 mr-2" />
-                  ./twitter
-                </Button>
-              </div>
+        <div className="animate-fade-in-delay mb-12">
+          <a href="mailto:pulajmani@gmail.com" className="inline-block">
+            <Button size="lg" className="bg-green-600 hover:bg-green-500 text-white font-mono px-8 py-3 rounded-lg hover:scale-105 transition-all duration-300">
+              <Mail className="w-5 h-5 mr-3" />
+              pulajmani@gmail.com
+            </Button>
+          </a>
+        </div>
+        
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 max-w-2xl mx-auto mb-12">
+          <a href="#" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">
+            <Github className="w-8 h-8 text-blue-400 mb-2" />
+            <span className="text-blue-300 font-mono text-sm">GitHub</span>
+          </a>
+          <a href="#" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">
+            <Linkedin className="w-8 h-8 text-green-400 mb-2" />
+            <span className="text-blue-300 font-mono text-sm">LinkedIn</span>
+          </a>
+          <a href="#" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">
+            <FileText className="w-8 h-8 text-purple-400 mb-2" />
+            <span className="text-blue-300 font-mono text-sm">Resume</span>
+          </a>
+          <a href="#" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">
+            <Twitter className="w-8 h-8 text-gray-400 mb-2" />
+            <span className="text-blue-300 font-mono text-sm">X</span>
+          </a>
+          <a href="tel:+14164327632" className="flex flex-col items-center p-4 terminal-card hover:scale-105 transition-all duration-300">
+            <Phone className="w-8 h-8 text-cyan-400 mb-2" />
+            <span className="text-blue-300 font-mono text-sm">Phone</span>
+          </a>
+          <div className="flex flex-col items-center p-4 terminal-card">
+            <div className="w-8 h-8 text-yellow-400 mb-2 flex items-center justify-center">
+              <span className="text-2xl">📧</span>
             </div>
+            <span className="text-blue-300 font-mono text-sm">Contact</span>
           </div>
         </div>
         
-        <div className="mt-8 text-green-400 font-mono text-sm phosphor-text">
-          <div>CONNECTION_STATUS: READY</div>
-          <div>RESPONSE_TIME: &lt; 24h</div>
+        <div className="text-blue-300 font-mono mb-8 leading-relaxed">
+          <p>Thanks for checking out my portfolio. I appreciate your time, and I hope we get the chance to connect or collaborate soon!</p>
+        </div>
+        
+        <div className="text-green-400 font-mono text-2xl phosphor-text">
+          :)
         </div>
       </div>
     </section>
