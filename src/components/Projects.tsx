@@ -10,11 +10,11 @@ const projects = [
     duration: "Jan 2025 – Apr 2025", 
     role: "Machine Learning Engineer",
     location: "Kingston, ON",
-    description: "Built and deployed a motion classification system using accelerometer data, achieving 100% test accuracy in detecting walking vs. jumping with a logistic regression model",
+    description: "motion classification system with 100% accuracy detecting walking vs jumping",
     technologies: ["Python", "PyQt5", "Pandas", "Scikit-learn", "Phyphox", "Machine Learning"],
     highlights: [
-      "Engineered statistical features (RMS, skewness, kurtosis, variance) and applied noise reduction techniques (linear interpolation, moving averages) to preprocess time-series data collected via Phyphox",
-      "Developed a Python-based desktop app using PyQt5, enabling user-driven activity predictions through custom CSV input and real-time data visualization"
+      "built statistical features and noise reduction for time-series data",
+      "created python/pyqt5 desktop app for real-time predictions"
     ]
   },
   {
@@ -22,11 +22,11 @@ const projects = [
     duration: "Sept 2024 – Dec 2024",
     role: "Machine Learning Engineer", 
     location: "Kingston, ON",
-    description: "Developed a real-time door monitoring app using React Native, C++, and Java, integrating Arduino with PIR sensors and Wi-Fi modules",
+    description: "real-time door monitoring app with arduino sensors reducing unauthorized entries by 40%",
     technologies: ["React Native", "C++", "Java", "Arduino", "PIR Sensors", "Wi-Fi", "SQL"],
     highlights: [
-      "Enabled alerts and reduced unauthorized entries by 40% through intelligent sensor integration",
-      "Normalized SQL data models for sensor alerts, improving query performance and enabling real-time status tracking, with potential to prevent 100+ incidents annually"
+      "integrated pir sensors with react native, c++, java",
+      "built sql models for real-time alerts and tracking"
     ]
   },
   {
@@ -34,11 +34,11 @@ const projects = [
     duration: "Jan 2024 – Apr 2024",
     role: "Software Engineer, ML",
     location: "Kingston, ON",
-    description: "Created an API to manage 800+ profiles and 15 admin users, automating FREC hiring and reducing scheduling errors by 93%",
+    description: "o-week management api for 800+ profiles reducing scheduling errors by 93%",
     technologies: ["Power Automate", "VBA", "SQL", "REST API", "Process Automation"],
     highlights: [
-      "Built a system using Power Automate, VBA, and SQL, improving process efficiency by 70% and cutting manual processing time by 60%",
-      "Developed comprehensive user management and scheduling automation system"
+      "used power automate, vba, sql improving efficiency by 70%",
+      "automated user management and scheduling system"
     ]
   }
 ];

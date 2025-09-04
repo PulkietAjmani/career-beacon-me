@@ -9,10 +9,9 @@ const experiences = [
     duration: "May 2025 – Aug 2025",
     location: "Toronto, ON",
     highlights: [
-      "Engineered an employee document automation platform with Python standardizing 300+ customer configuration documents, reducing manual rework by 95% and improving delivery speed by 10%",
-      "Streamlined Ericsson PCC production on core networks, by contributing to deployment workflows using Kubernetes and Docker containerization, reducing rollout time by 30% and strengthening service availability across operator environments",
-      "Reduced production defects by spearheading regression, load, and feature validation test cases, supporting end-to-end software verification with Jenkins pipelines and Helm-based cloud infrastructure",
-      "Designed interactive Power BI dashboards that automated 90% of fiscal reporting tasks, enabling PMO teams to track budgets, KPIs, and status updates with real-time accuracy"
+      "built employee document automation platform with python (300+ docs, 95% less manual work)",
+      "deployed kubernetes/docker workflows reducing rollout time by 30%",
+      "created power bi dashboards automating 90% of fiscal reporting"
     ]
   },
   {
@@ -21,9 +20,9 @@ const experiences = [
     duration: "May 2024 – Aug 2024",
     location: "Toronto, ON",
     highlights: [
-      "Analyzed large data sets using SQL to uncover insights that enhanced participant experience in Blue Jays Care Camps, resulting in a 15% increase in positive feedback from campers and their families",
-      "Engineered Tableau dashboards to visualize key performance metrics for camps, delivering decision-making processes and 20% increase in resource allocation efficiency",
-      "Managed 350+ unstructured customer feedback by using AWS libraries, translating and automating data findings to actionable insights and strategies"
+      "analyzed datasets with sql improving camp experience (15% better feedback)",
+      "built tableau dashboards increasing resource efficiency by 20%",
+      "processed 350+ customer feedback using aws automation"
     ]
   }
 ];
@@ -35,9 +34,8 @@ const extracurricularExperiences = [
     duration: "Sept 2024 – Apr 2025",
     location: "Kingston, ON",
     highlights: [
-      "Responsible for developing the codebase for real-time software, focusing on robot navigation and sensor integration",
-      "Engineered software solutions with Rust, C++ and Python, incorporating machine learning libraries (OpenCV) for object detection",
-      "Improved autonomous robot functionality by incorporating sophisticated algorithms, computer vision techniques, and control frameworks, resulting in enhanced navigation and overall responsiveness of robotic systems"
+      "built real-time robot navigation software in rust, c++, python",
+      "integrated opencv for object detection and autonomous movement"
     ]
   },
   {
@@ -46,8 +44,8 @@ const extracurricularExperiences = [
     duration: "Sept 2023 – Apr 2024",
     location: "Kingston, ON",
     highlights: [
-      "Developed control algorithms to regulate speed, acceleration, braking, and stability for an Hyperloop pod, improving system efficiency by 20%",
-      "Utilized Python and MATLAB to implement control algorithms, while employing SolidWorks, Flow Simulation, and ANSYS for pod dynamics design and simulation"
+      "built hyperloop pod control algorithms improving efficiency by 20%",
+      "used python/matlab for controls, solidworks/ansys for simulation"
     ]
   }
 ];

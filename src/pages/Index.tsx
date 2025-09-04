@@ -12,8 +12,6 @@ const Index = () => {
       <Hero />
       <About />
       <Experience />
-      <Education />
-      <Skills />
       <Projects />
       <Contact />
     </div>
