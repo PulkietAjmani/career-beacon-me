@@ -41,7 +41,7 @@ const Hero = () => {
           
           <h1 className="text-6xl md:text-8xl font-bold text-blue-400 mb-6 tracking-tight font-mono terminal-glow">
             <TypewriterText 
-              text="> PULKIET " 
+              text="> Pulkiet " 
               speed={150} 
               className="text-blue-400"
               showCursor={false}
