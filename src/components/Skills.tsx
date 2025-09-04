@@ -48,7 +48,7 @@ const Skills = () => {
               <div>
                 <h3 className="text-green-400 font-bold mb-3 text-lg phosphor-text">DevOps:</h3>
                 <p className="leading-relaxed">
-                  Kubernetes • GCP • Docker
+                  Kubernetes • GCP • Docker • Jenkins • Splunk
                 </p>
               </div>
               
