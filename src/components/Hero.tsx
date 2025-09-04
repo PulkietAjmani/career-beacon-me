@@ -57,7 +57,7 @@ const Hero = () => {
           </h1>
           <div className="text-xl md:text-2xl text-blue-300 mb-8 font-mono terminal-text">
             <TypewriterText 
-              text="$ ./execute computer_engineer.sh --specialization=ML,AI,SOFTWARE"
+              text="$ ./execute computer_engineer.sh --specialization=ML,AI,DATA"
               speed={60}
               delay={2800}
             />
