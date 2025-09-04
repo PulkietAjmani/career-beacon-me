@@ -13,11 +13,15 @@ export const useTypewriter = ({ text, speed = 50, delay = 0 }: UseTypewriterProp
   useEffect(() => {
     if (!text) return;
 
+    // Reset state when text changes
+    setDisplayText('');
+    setIsComplete(false);
+
     const timeout = setTimeout(() => {
       let index = 0;
       const timer = setInterval(() => {
         if (index < text.length) {
-          setDisplayText((prev) => prev + text.charAt(index));
+          setDisplayText(text.substring(0, index + 1));
           index++;
         } else {
           setIsComplete(true);
