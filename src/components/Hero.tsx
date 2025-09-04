@@ -48,7 +48,7 @@ const Hero = () => {
             />
             <span className="text-green-400 phosphor-text">
               <TypewriterText 
-                text="AJMANI" 
+                text="Ajmani" 
                 speed={150} 
                 delay={1200}
                 showCursor={false}
