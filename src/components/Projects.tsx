@@ -7,6 +7,7 @@ import TypewriterText from "./TypewriterText";
 const projects = [
   {
     title: "Human Activity Recognition System",
+    githubUrl: "https://github.com/PulkietAjmani/JumpPredictor",
     duration: "Jan 2025 – Apr 2025", 
     role: "Machine Learning Engineer",
     location: "Kingston, ON",
@@ -18,6 +19,7 @@ const projects = [
   },
   {
     title: "Automated Door Sensor",
+    githubUrl: "https://github.com/PulkietAjmani/DoorWebApp",
     duration: "Sept 2024 – Dec 2024",
     role: "Machine Learning Engineer", 
     location: "Kingston, ON",
@@ -29,6 +31,7 @@ const projects = [
   },
   {
     title: "Queen's O-Week Administration Software",
+    githubUrl: null,
     duration: "Jan 2024 – Apr 2024",
     role: "Software Engineer",
     location: "Kingston, ON",
@@ -68,7 +71,22 @@ const Projects = () => {
               <div className="p-6">
                 <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-4">
                   <div className="flex-1">
-                    <h3 className="text-2xl text-green-400 mb-2 font-mono phosphor-text">{project.title}</h3>
+                    {project.githubUrl ? (
+                      <a 
+                        href={project.githubUrl} 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="hover:text-green-300 transition-colors"
+                      >
+                        <h3 className="text-2xl text-green-400 mb-2 font-mono phosphor-text hover:underline cursor-pointer">
+                          {project.title}
+                        </h3>
+                      </a>
+                    ) : (
+                      <h3 className="text-2xl text-green-400 mb-2 font-mono phosphor-text">
+                        {project.title}
+                      </h3>
+                    )}
                     <p className="text-blue-400 text-lg font-mono mb-2 terminal-glow">{project.role}</p>
                     <p className="text-blue-300 leading-relaxed mb-4 font-mono">{project.description}</p>
                   </div>
