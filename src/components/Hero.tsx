@@ -31,7 +31,7 @@ const Hero = () => {
           <div className="mb-8 relative">
             <div className="w-48 h-48 rounded-lg overflow-hidden terminal-border shadow-2xl hover:scale-105 transition-transform duration-300">
               <img 
-                src="/lovable-uploads/315ce1a0-ad8b-4f07-8ef0-734438617d82.png" 
+                src="/lovable-uploads/918125b9-031e-41cc-ab27-d2e21255ea0b.png" 
                 alt="Pulkiet Ajmani - Computer Engineering Student" 
                 className="w-full h-full object-cover"
               />
