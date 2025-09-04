@@ -41,17 +41,17 @@ const Hero = () => {
           
           <h1 className="text-6xl md:text-8xl font-bold text-blue-400 mb-6 tracking-tight font-mono terminal-glow">
             <TypewriterText 
-              text="> System " 
+              text="Hey, I'm " 
               speed={150} 
               className="text-blue-400"
               showCursor={false}
             />
             <span className="text-green-400 phosphor-text">
               <TypewriterText 
-                text="Ajmani" 
+                text="Pulkiet!" 
                 speed={150} 
                 delay={1200}
-                showCursor={false}
+                showCursor={true}
               />
             </span>
           </h1>
