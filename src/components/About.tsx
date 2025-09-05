@@ -19,7 +19,7 @@ const About = () => {
             <div className="text-blue-300 text-lg leading-relaxed space-y-6 font-mono">
               <p>
                 <TypewriterText
-                  text="I'm Pulkiet, a Computer Engineering student at Queen's University with a strong passion for artificial intelligence, cloud computing, finance/crypto, and sports analytics. I'm driven by how scalable systems and intelligent models can transform raw data into real-world impact."
+                  text="I'm Pulkiet, a Computer Engineering student at Queen's University passionate about AI, cloud computing, and sports analytics. I love building scalable systems that transform data into real-world impact."
                   speed={20}
                   delay={2000}
                   showCursor={false}
@@ -28,27 +28,18 @@ const About = () => {
               
               <p>
                 <TypewriterText
-                  text="I enjoy designing solutions that bring together cloud-native technologies, machine learning, and data-driven insights. Whether it's deploying models in the cloud, analyzing player performance through advanced sports metrics, or exploring the mechanics of financial systems, I'm always looking for ways to connect theory with practice."
+                  text="My projects span full-stack development, machine learning, and data analytics. Whether it's deploying models in the cloud or analyzing sports performance, I'm always looking to connect theory with practice."
                   speed={20}
-                  delay={8000}
-                  showCursor={false}
-                />
-              </p>
-              
-              <p>
-                <TypewriterText
-                  text="My projects often span full-stack development, distributed systems, and predictive analytics—fields where efficiency, intelligence, and creativity intersect. Sports analytics fuels my love for uncovering strategic insights from data, while cloud engineering allows me to build scalable, high-performance platforms that make those insights actionable."
-                  speed={20}
-                  delay={14000}
+                  delay={6000}
                   showCursor={false}
                 />
               </p>
 
               <p>
                 <TypewriterText
-                  text="This site is a place where I showcase my projects, share ideas, and explore the technologies shaping the future. Feel free to dive in and reach out—I'm always open to connecting and collaborating."
+                  text="Feel free to explore my work and reach out—I'm always open to connecting and collaborating on exciting projects."
                   speed={20}
-                  delay={20000}
+                  delay={10000}
                   showCursor={true}
                 />
               </p>
@@ -59,7 +50,7 @@ const About = () => {
                 <TypewriterText
                   text="> status: studying + seeking internship opportunities"
                   speed={40}
-                  delay={27000}
+                  delay={13000}
                 />
               </p>
             </div>
