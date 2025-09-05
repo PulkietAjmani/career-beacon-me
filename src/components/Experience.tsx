@@ -51,7 +51,7 @@ const Experience = () => {
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
             <TypewriterText 
-              text="> EXPERIENCE.log"
+              text="EXPERIENCE"
               speed={80}
               delay={500}
             />
@@ -101,7 +101,7 @@ const Experience = () => {
         <div className="text-center mb-12">
           <h3 className="text-4xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
             <TypewriterText 
-              text="> EXTRACURRICULAR.log"
+              text="EXTRACURRICULAR"
               speed={80}
               delay={1000}
             />

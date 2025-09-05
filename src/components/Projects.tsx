@@ -44,7 +44,7 @@ const Projects = () => {
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
             <TypewriterText 
-              text="> PROJECTS.dir"
+              text="PROJECTS"
               speed={80}
               delay={500}
             />
