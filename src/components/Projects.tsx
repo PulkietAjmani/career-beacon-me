@@ -39,8 +39,8 @@ const projects = [
 
 const Projects = () => {
   return (
-    <section id="projects" className="py-20 px-6 relative bg-black/5">
-      <div className="max-w-6xl mx-auto">
+    <section id="projects" className="py-12 sm:py-16 md:py-20 px-2 sm:px-4 md:px-6 relative bg-black/5">
+      <div className="max-w-full sm:max-w-4xl md:max-w-6xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
             <TypewriterText 
@@ -62,7 +62,7 @@ const Projects = () => {
         <div className="space-y-8">
           {projects.map((project, index) => (
             <div key={index} className="terminal-card hover:scale-[1.02] transition-all duration-500 animate-fade-in-delay">
-              <div className="p-6">
+              <div className="p-4 sm:p-6 space-y-4">
                 <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-4">
                   <div className="flex-1">
                     {project.githubUrl ? (

@@ -2,8 +2,8 @@ import TypewriterText from "./TypewriterText";
 
 const About = () => {
   return (
-    <section id="about" className="py-16 px-6 relative">
-      <div className="max-w-4xl mx-auto">
+    <section id="about" className="py-8 sm:py-12 md:py-16 px-2 sm:px-4 md:px-6 relative">
+      <div className="max-w-full sm:max-w-3xl md:max-w-4xl mx-auto">
         <div className="text-center mb-12 animate-fade-in">
           <h2 className="text-4xl font-bold text-blue-400 mb-4 font-mono terminal-glow">
             <TypewriterText 
@@ -15,7 +15,7 @@ const About = () => {
         </div>
         
         <div className="terminal-card animate-fade-in-delay">
-          <div className="p-8 space-y-6">
+          <div className="p-4 sm:p-6 md:p-8 space-y-4 sm:space-y-6">
             <div className="text-blue-300 text-lg leading-relaxed space-y-6 font-mono">
               <p>
                 <TypewriterText

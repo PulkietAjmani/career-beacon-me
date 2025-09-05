@@ -5,8 +5,8 @@ import { GraduationCap, Calendar, MapPin } from "lucide-react";
 
 const Education = () => {
   return (
-    <section id="education" className="py-16 px-6 relative">
-      <div className="max-w-4xl mx-auto">
+    <section id="education" className="py-8 sm:py-12 md:py-16 px-2 sm:px-4 md:px-6 relative">
+      <div className="max-w-full sm:max-w-3xl md:max-w-4xl mx-auto">
         <div className="text-center mb-12 animate-fade-in">
           <h2 className="text-4xl font-bold text-blue-400 mb-4 font-mono terminal-glow">
             <TypewriterText 
@@ -27,7 +27,7 @@ const Education = () => {
         
         <div className="space-y-8">
         <div className="terminal-card hover:scale-[1.02] transition-all duration-500 animate-fade-in-delay">
-          <div className="p-6">
+          <div className="p-4 sm:p-6 space-y-4 sm:space-y-6">
             <div className="flex items-center mb-4">
               <GraduationCap className="w-8 h-8 text-blue-400 mr-4 terminal-glow" />
               <div>

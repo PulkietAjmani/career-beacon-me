@@ -7,8 +7,8 @@ import TypewriterText from "./TypewriterText";
 
 const Contact = () => {
   return (
-    <section id="contact" className="py-20 px-6 relative">
-      <div className="max-w-4xl mx-auto text-center">
+    <section id="contact" className="py-12 sm:py-16 md:py-20 px-2 sm:px-4 md:px-6 relative">
+      <div className="max-w-full sm:max-w-3xl md:max-w-4xl mx-auto text-center">
         <div className="animate-fade-in">
           <h2 className="text-5xl font-bold text-blue-400 mb-8 font-mono terminal-glow">
             Let's Connect

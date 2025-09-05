@@ -46,8 +46,8 @@ const extracurricularExperiences = [
 
 const Experience = () => {
   return (
-    <section id="experience" className="py-20 px-6 relative">
-      <div className="max-w-6xl mx-auto">
+    <section id="experience" className="py-12 sm:py-16 md:py-20 px-2 sm:px-4 md:px-6 relative">
+      <div className="max-w-full sm:max-w-4xl md:max-w-6xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
             <TypewriterText 
@@ -69,7 +69,7 @@ const Experience = () => {
         <div className="space-y-8 mb-16">
           {experiences.map((exp, index) => (
             <div key={index} className="terminal-card hover:scale-[1.02] transition-all duration-500 animate-fade-in-delay">
-              <div className="p-6">
+              <div className="p-4 sm:p-6 space-y-4">
                 <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-4">
                   <div>
                     <h3 className="text-2xl text-blue-400 mb-2 font-mono terminal-glow">{exp.title}</h3>
@@ -119,7 +119,7 @@ const Experience = () => {
         <div className="space-y-8">
           {extracurricularExperiences.map((exp, index) => (
             <div key={index} className="terminal-card hover:scale-[1.02] transition-all duration-500 animate-fade-in-delay">
-              <div className="p-6">
+              <div className="p-4 sm:p-6 space-y-4">
                 <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-4">
                   <div>
                     <h3 className="text-2xl text-green-400 mb-2 font-mono phosphor-text">{exp.title}</h3>

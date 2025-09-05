@@ -4,8 +4,8 @@ import TypewriterText from "./TypewriterText";
 
 const Hero = () => {
   return (
-    <div id="hero" className="min-h-screen flex items-center justify-center px-4">
-      <div className="w-full max-w-sm sm:max-w-md md:max-w-2xl lg:max-w-4xl">
+    <div id="hero" className="min-h-screen flex items-center justify-center px-2 sm:px-4 md:px-6">
+      <div className="w-full max-w-full sm:max-w-2xl md:max-w-4xl lg:max-w-6xl mx-auto">
         <div className="animate-fade-in-slow">
           {/* Clean profile image */}
           <div className="mb-6 sm:mb-8 flex justify-center">
