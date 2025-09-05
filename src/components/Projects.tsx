@@ -42,9 +42,9 @@ const Projects = () => {
     <section id="projects" className="py-12 sm:py-16 md:py-20 px-2 sm:px-4 md:px-6 relative bg-black/5">
       <div className="max-w-full sm:max-w-4xl md:max-w-6xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
             <TypewriterText 
-              text="PROJECTS"
+              text="> PROJECTS"
               speed={80}
               delay={500}
             />

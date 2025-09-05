@@ -20,7 +20,7 @@ const Hero = () => {
           
           {/* Simple, clean heading */}
           <div className="space-y-2 sm:space-y-3 md:space-y-4 text-left w-full">
-            <h1 className="text-xl sm:text-2xl md:text-4xl lg:text-5xl font-bold terminal-text break-words">
+            <h1 className="text-lg sm:text-xl md:text-2xl lg:text-4xl font-bold terminal-text break-words">
               <TypewriterText 
                 text="Hey, I'm " 
                 speed={100} 
@@ -37,7 +37,7 @@ const Hero = () => {
               </span>
             </h1>
             
-            <div className="text-sm sm:text-base md:text-lg terminal-muted space-y-1 sm:space-y-2">
+            <div className="text-xs sm:text-sm md:text-base terminal-muted space-y-1 sm:space-y-2">
               <p className="break-words">
                 <TypewriterText
                   text="I'm 20, based in Toronto."
@@ -58,7 +58,7 @@ const Hero = () => {
             
             <div className="text-xs sm:text-sm md:text-base terminal-text space-y-2 leading-relaxed">
               <div className="space-y-2">
-                <h2 className="text-base sm:text-lg md:text-xl terminal-accent">
+                <h2 className="text-sm sm:text-base md:text-lg terminal-accent">
                   <TypewriterText
                     text="I'm currently..."
                     speed={60}

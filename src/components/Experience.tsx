@@ -49,9 +49,9 @@ const Experience = () => {
     <section id="experience" className="py-12 sm:py-16 md:py-20 px-2 sm:px-4 md:px-6 relative">
       <div className="max-w-full sm:max-w-4xl md:max-w-6xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
             <TypewriterText 
-              text="EXPERIENCE"
+              text="> EXPERIENCE"
               speed={80}
               delay={500}
             />
@@ -99,9 +99,9 @@ const Experience = () => {
         </div>
 
         <div className="text-center mb-12">
-          <h3 className="text-4xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
+          <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
             <TypewriterText 
-              text="EXTRACURRICULAR"
+              text="> EXTRACURRICULAR"
               speed={80}
               delay={1000}
             />
