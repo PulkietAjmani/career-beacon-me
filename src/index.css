@@ -6,34 +6,23 @@
 All colors MUST be HSL.
 */
 
-/* Futuristic Computer Terminal Design System */
+/* Minimal Terminal Design System */
 :root {
-  /* Terminal color palette */
-  --terminal-green: 120 100% 50%;
-  --terminal-blue: 210 100% 60%;
-  --terminal-cyan: 180 100% 50%;
-  --terminal-white: 0 0% 90%;
-  --terminal-amber: 45 100% 55%;
+  /* Terminal color palette - clean and minimal */
+  --terminal-green: 120 70% 60%;
+  --terminal-blue: 210 80% 70%;
+  --terminal-cyan: 180 70% 60%;
+  --terminal-white: 0 0% 95%;
+  --terminal-gray: 220 15% 65%;
   
-  /* Primary colors for computer interface */
-  --primary-blue: 210 100% 60%;
-  --secondary-blue: 220 80% 70%;
-  --accent-green: 120 100% 50%;
+  /* Clean backgrounds */
+  --bg-primary: 0 0% 7%;
+  --bg-secondary: 220 13% 12%;
+  --bg-accent: 220 13% 15%;
   
-  /* Computer terminal gradients */
-  --gradient-primary: linear-gradient(135deg, hsl(0 0% 0%), hsl(210 50% 5%));
-  --gradient-secondary: linear-gradient(135deg, hsl(210 100% 60%), hsl(180 100% 50%));
-  --gradient-terminal: linear-gradient(135deg, hsl(0 0% 2%), hsl(210 20% 8%));
-  
-  /* Terminal glassmorphism */
-  --glass-bg: rgba(33, 150, 243, 0.05);
-  --glass-border: rgba(33, 150, 243, 0.2);
-  --glass-shadow: 0 8px 32px rgba(33, 150, 243, 0.15);
-  
-  /* Terminal effects */
-  --terminal-glow: 0 0 10px hsl(var(--terminal-blue)), 0 0 20px hsl(var(--terminal-blue));
-  --terminal-text-shadow: 0 0 5px currentColor;
-  --scanline-bg: linear-gradient(transparent 50%, rgba(33, 150, 243, 0.03) 50%);
+  /* Minimal borders and subtle effects */
+  --border-subtle: 220 13% 20%;
+  --text-shadow: 0 0 1px currentColor;
 }
 
 @layer base {
@@ -130,86 +119,44 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-black text-blue-300 min-h-screen font-mono;
-    background-image: var(--scanline-bg);
-    background-size: 100% 4px;
+    @apply min-h-screen font-mono;
+    background: hsl(var(--bg-primary));
+    color: hsl(var(--terminal-white));
   }
 }
 
 @layer components {
   .terminal-card {
-    @apply bg-black/80 backdrop-blur-sm border border-blue-500/30 shadow-lg;
-    box-shadow: var(--terminal-glow), inset 0 1px 0 rgba(33, 150, 243, 0.1);
-  }
-  
-  .computer-panel {
-    @apply bg-gray-900/90 backdrop-blur-sm border border-blue-400/40;
-    box-shadow: 0 0 15px rgba(33, 150, 243, 0.2), inset 0 1px 0 rgba(33, 150, 243, 0.1);
+    background: hsl(var(--bg-secondary));
+    border: 1px solid hsl(var(--border-subtle));
+    @apply shadow-lg;
   }
   
   .terminal-text {
-    @apply text-blue-300 font-mono;
-    text-shadow: var(--terminal-text-shadow);
+    color: hsl(var(--terminal-white));
+    @apply font-mono;
   }
   
-  .terminal-glow {
-    @apply text-blue-400;
-    text-shadow: var(--terminal-glow);
+  .terminal-accent {
+    color: hsl(var(--terminal-blue));
   }
   
-  .computer-grid {
-    background-image: 
-      linear-gradient(rgba(33, 150, 243, 0.1) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(33, 150, 243, 0.1) 1px, transparent 1px);
-    background-size: 20px 20px;
+  .terminal-success {
+    color: hsl(var(--terminal-green));
   }
   
-  .terminal-border {
-    border: 1px solid hsl(var(--terminal-blue));
-    box-shadow: 0 0 10px rgba(33, 150, 243, 0.3);
+  .terminal-muted {
+    color: hsl(var(--terminal-gray));
   }
   
-  .phosphor-text {
-    @apply text-green-400;
-    text-shadow: 0 0 5px #4ade80, 0 0 10px #4ade80;
+  .minimal-border {
+    border: 1px solid hsl(var(--border-subtle));
   }
 }
 
 @layer utilities {
-  .animate-float {
-    animation: float 6s ease-in-out infinite;
-  }
-  
-  .animate-float-slow {
-    animation: float 8s ease-in-out infinite;
-  }
-  
-  .animate-float-reverse {
-    animation: float 7s ease-in-out infinite reverse;
-  }
-  
-  .animate-fade-in-delay {
-    animation: fade-in 0.8s ease-out 0.2s both;
-  }
-  
-  .animate-fade-in-delay-2 {
-    animation: fade-in 0.8s ease-out 0.4s both;
-  }
-  
-  .animate-typewriter {
-    animation: typewriter 4s steps(40, end), blink-caret 0.75s step-end infinite;
-  }
-  
-  .animate-terminal-glow {
-    animation: terminal-glow 2s ease-in-out infinite alternate;
-  }
-  
-  .animate-scan-line {
-    animation: scan-line 2s linear infinite;
-  }
-  
-  .animate-matrix-rain {
-    animation: matrix-rain 20s linear infinite;
+  .animate-fade-in-slow {
+    animation: fade-in 1.2s ease-out both;
   }
   
   .animate-cursor-blink {
@@ -217,51 +164,7 @@ All colors MUST be HSL.
   }
 }
 
-@keyframes float {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-20px);
-  }
-}
-
-@keyframes typewriter {
-  from { width: 0; }
-  to { width: 100%; }
-}
-
-@keyframes blink-caret {
-  from, to { border-color: transparent; }
-  50% { border-color: hsl(var(--terminal-blue)); }
-}
-
-@keyframes terminal-glow {
-  0% {
-    box-shadow: 0 0 5px rgba(33, 150, 243, 0.5), 0 0 10px rgba(33, 150, 243, 0.3);
-  }
-  100% {
-    box-shadow: 0 0 20px rgba(33, 150, 243, 0.8), 0 0 30px rgba(33, 150, 243, 0.5);
-  }
-}
-
-@keyframes scan-line {
-  0% { transform: translateY(-100%); opacity: 0; }
-  50% { opacity: 1; }
-  100% { transform: translateY(100vh); opacity: 0; }
-}
-
 @keyframes cursor-blink {
   0%, 50% { opacity: 1; }
   51%, 100% { opacity: 0; }
-}
-
-@keyframes hologram {
-  0%, 100% { background-position: 0% 0%; }
-  50% { background-position: 100% 100%; }
-}
-
-@keyframes matrix-rain {
-  0% { transform: translateY(-100vh); }
-  100% { transform: translateY(100vh); }
 }

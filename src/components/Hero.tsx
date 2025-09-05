@@ -4,85 +4,43 @@ import TypewriterText from "./TypewriterText";
 
 const Hero = () => {
   return (
-    <div id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden computer-grid">
-      {/* Computer terminal background */}
-      <div className="absolute inset-0 bg-gradient-terminal"></div>
-      
-      {/* Scanning line effect */}
-      <div className="absolute top-0 left-0 w-full h-px bg-blue-400/50 animate-scan-line"></div>
-      
-      {/* Grid overlay */}
-      <div className="absolute inset-0 opacity-10">
-        {[...Array(10)].map((_, i) => (
-          <div
-            key={i}
-            className={`absolute w-px bg-gradient-to-b from-blue-400/30 to-transparent`}
-            style={{
-              left: `${i * 10}%`,
-              height: '100%',
-            }}
-          />
-        ))}
-      </div>
-      
-      <div className="relative z-10 text-center max-w-4xl mx-auto px-6">
-        <div className="animate-fade-in flex flex-col items-center">
-          {/* Profile Image with terminal border */}
-          <div className="mb-8 relative">
-            <div className="w-48 h-48 rounded-lg overflow-hidden terminal-border shadow-2xl hover:scale-105 transition-transform duration-300">
+    <div id="hero" className="min-h-screen flex items-center justify-center px-8">
+      <div className="max-w-4xl w-full">
+        <div className="animate-fade-in-slow">
+          {/* Clean profile image */}
+          <div className="mb-12 flex justify-center">
+            <div className="w-32 h-32 rounded-lg overflow-hidden minimal-border">
               <img 
                 src="/lovable-uploads/918125b9-031e-41cc-ab27-d2e21255ea0b.png" 
                 alt="Pulkiet Ajmani - Computer Engineering Student" 
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="absolute -inset-4 bg-blue-400/10 rounded-lg blur-xl animate-terminal-glow"></div>
           </div>
           
-          <h1 className="text-6xl md:text-8xl font-bold text-blue-400 mb-6 tracking-tight font-mono terminal-glow">
-            <TypewriterText 
-              text="Hey, I'm " 
-              speed={150} 
-              className="text-blue-400"
-              showCursor={false}
-            />
-            <span className="text-green-400 phosphor-text">
-              <TypewriterText 
-                text="Pulkiet!" 
-                speed={150} 
-                delay={1200}
-                showCursor={true}
-              />
-            </span>
-          </h1>
-          <div className="text-xl md:text-2xl text-blue-300 mb-8 font-mono terminal-text">
-            <TypewriterText 
-              text="$ ./execute computer_engineer.sh --specialization=ML,AI,DATA"
-              speed={60}
-              delay={2800}
-            />
-          </div>
-          <div className="text-lg text-blue-200 mb-12 max-w-2xl mx-auto leading-relaxed font-mono">
-            <TypewriterText
-              text="System initializing... Loading expertise in machine learning algorithms, data processing pipelines, and next-generation software architectures."
-              speed={40}
-              delay={5000}
-              showCursor={false}
-            />
+          {/* Simple, clean heading */}
+          <div className="space-y-6 text-left max-w-2xl">
+            <h1 className="text-4xl md:text-5xl font-bold terminal-text">
+              Hey, I'm <span className="terminal-success">Pulkiet</span>!
+            </h1>
+            
+            <div className="text-lg terminal-muted space-y-2">
+              <p>I'm 20, based in <span className="terminal-accent">Toronto</span>.</p>
+              <p>I've been building things for <span className="terminal-accent">1825+ days</span>.</p>
+            </div>
+            
+            <div className="text-base terminal-text space-y-3 leading-relaxed">
+              <div className="space-y-2">
+                <h2 className="text-xl terminal-accent">I'm currently...</h2>
+                <div className="space-y-1 ml-4">
+                  <p><span className="terminal-success">{'>'}</span> Computer Engineering student specializing in <span className="terminal-accent">ML, AI, and Data Science</span></p>
+                  <p><span className="terminal-success">{'>'}</span> Building next-generation software architectures</p>
+                  <p><span className="terminal-success">{'>'}</span> Working on machine learning algorithms and data processing pipelines</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-      
-      {/* Terminal status indicators */}
-      <div className="absolute bottom-4 left-4 text-green-400 font-mono text-sm phosphor-text">
-        <div>STATUS: ONLINE</div>
-        <div>UPTIME: {new Date().toLocaleTimeString()}</div>
-      </div>
-      
-      {/* System info */}
-      <div className="absolute bottom-4 right-4 text-blue-400 font-mono text-sm terminal-text">
-        <div>SYS: PORTFOLIO_v2.0</div>
-        <div>USER: pulkiet@system</div>
       </div>
     </div>
   );
