@@ -5,32 +5,53 @@ const About = () => {
     <section id="about" className="py-20 px-6 relative">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-4xl font-bold text-foreground mb-6">
-            About Me
+          <h2 className="text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
+            <TypewriterText 
+              text="> ABOUT_ME.exe"
+              speed={100}
+              delay={500}
+            />
           </h2>
         </div>
         
-        <div className="professional-card animate-fade-in-delay">
+        <div className="terminal-card animate-fade-in-delay">
           <div className="p-8 space-y-6">
-            <div className="text-foreground text-lg leading-relaxed space-y-6">
+            <div className="text-blue-300 text-lg leading-relaxed space-y-4 font-mono">
               <p>
-                I'm based in Toronto, studying Computer Engineering with a passion for innovation and technology.
+                <TypewriterText
+                  text="based in toronto studying computer engineering."
+                  speed={30}
+                  delay={2000}
+                  showCursor={false}
+                />
               </p>
               
               <p>
-                My focus is on building intelligent systems using machine learning and data science, 
-                creating solutions that make a meaningful impact.
+                <TypewriterText
+                  text="building things with ml and data."
+                  speed={25}
+                  delay={3500}
+                  showCursor={false}
+                />
               </p>
               
               <p>
-                Currently seeking internship opportunities in AI, data science, and machine learning 
-                where I can apply my skills and continue learning from industry professionals.
+                <TypewriterText
+                  text="seeking internships in ai, data science, and machine learning."
+                  speed={25}
+                  delay={5000}
+                  showCursor={true}
+                />
               </p>
             </div>
             
-            <div className="mt-8 p-6 bg-primary/5 border border-primary/20 rounded-lg">
-              <p className="text-primary text-center font-semibold">
-                Open to internship opportunities in AI, ML, and Data Science
+            <div className="mt-8 p-4 bg-green-400/10 border border-green-400/30 rounded-lg">
+              <p className="text-green-400 text-center font-mono phosphor-text">
+                <TypewriterText
+                  text="> status: studying + seeking internship opportunities"
+                  speed={40}
+                  delay={7000}
+                />
               </p>
             </div>
           </div>
