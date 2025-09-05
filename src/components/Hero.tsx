@@ -4,12 +4,12 @@ import TypewriterText from "./TypewriterText";
 
 const Hero = () => {
   return (
-    <div id="hero" className="min-h-screen flex items-center justify-center px-2 sm:px-4 md:px-6">
+    <div id="hero" className="min-h-[75vh] flex items-center justify-center px-2 sm:px-4 md:px-6">
       <div className="w-full max-w-full sm:max-w-2xl md:max-w-4xl lg:max-w-6xl mx-auto">
         <div className="animate-fade-in-slow">
           {/* Clean profile image */}
           <div className="mb-6 sm:mb-8 flex justify-center">
-            <div className="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 rounded-lg overflow-hidden minimal-border">
+            <div className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 lg:w-56 lg:h-56 rounded-lg overflow-hidden minimal-border">
               <img 
                 src="/lovable-uploads/918125b9-031e-41cc-ab27-d2e21255ea0b.png" 
                 alt="Pulkiet Ajmani - Computer Engineering Student" 

@@ -2,7 +2,7 @@ import TypewriterText from "./TypewriterText";
 
 const About = () => {
   return (
-    <section id="about" className="py-8 sm:py-12 md:py-16 px-2 sm:px-4 md:px-6 relative">
+    <section id="about" className="py-4 sm:py-6 md:py-8 px-2 sm:px-4 md:px-6 relative">
       <div className="max-w-full sm:max-w-3xl md:max-w-4xl mx-auto">
         <div className="text-center mb-12 animate-fade-in">
           <h2 className="text-4xl font-bold text-blue-400 mb-4 font-mono terminal-glow">
