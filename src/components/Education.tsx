@@ -5,19 +5,19 @@ import { GraduationCap, Calendar, MapPin } from "lucide-react";
 
 const Education = () => {
   return (
-    <section id="education" className="py-20 px-6 relative">
+    <section id="education" className="py-16 px-6 relative">
       <div className="max-w-4xl mx-auto">
-        <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
+        <div className="text-center mb-12 animate-fade-in">
+          <h2 className="text-4xl font-bold text-blue-400 mb-4 font-mono terminal-glow">
             <TypewriterText 
-              text="> EDUCATION.config"
+              text="> EDUCATION"
               speed={100}
               delay={500}
             />
           </h2>
           <p className="text-lg text-blue-300 max-w-2xl mx-auto font-mono">
             <TypewriterText
-              text="// Initializing Computer Engineering & Business modules..."
+              text="computer engineering & business"
               speed={40}
               delay={1500}
               showCursor={false}

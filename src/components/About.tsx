@@ -2,12 +2,12 @@ import TypewriterText from "./TypewriterText";
 
 const About = () => {
   return (
-    <section id="about" className="py-20 px-6 relative">
+    <section id="about" className="py-16 px-6 relative">
       <div className="max-w-4xl mx-auto">
-        <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-5xl font-bold text-blue-400 mb-6 font-mono terminal-glow">
+        <div className="text-center mb-12 animate-fade-in">
+          <h2 className="text-4xl font-bold text-blue-400 mb-4 font-mono terminal-glow">
             <TypewriterText 
-              text="> ABOUT_ME.exe"
+              text="> ABOUT"
               speed={100}
               delay={500}
             />
