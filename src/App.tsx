@@ -49,7 +49,7 @@ const App = () => (
                     <Linkedin className="w-5 h-5" />
                   </a>
                   <a 
-                    href="https://drive.google.com/uc?export=download&id=1n1nZLCGeQM-TTwFQ28p8k9biQZwNTZm4" 
+                    href="https://drive.google.com/file/d/1hkwzXpnDEgY4CfX-va58A6P7D1qbfg3b/view?usp=sharing" 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="text-purple-400 hover:text-purple-300 hover:scale-110 transition-all duration-200"
