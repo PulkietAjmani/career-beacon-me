@@ -16,11 +16,11 @@ const About = () => {
         
         <div className="terminal-card animate-fade-in-delay">
           <div className="p-8 space-y-6">
-            <div className="text-blue-300 text-lg leading-relaxed space-y-4 font-mono">
+            <div className="text-blue-300 text-lg leading-relaxed space-y-6 font-mono">
               <p>
                 <TypewriterText
-                  text="based in toronto studying computer engineering."
-                  speed={30}
+                  text="I'm Pulkiet, a Computer Engineering student at Queen's University with a strong passion for artificial intelligence, cloud computing, finance/crypto, and sports analytics. I'm driven by how scalable systems and intelligent models can transform raw data into real-world impact."
+                  speed={20}
                   delay={2000}
                   showCursor={false}
                 />
@@ -28,18 +28,27 @@ const About = () => {
               
               <p>
                 <TypewriterText
-                  text="building things with ml and data."
-                  speed={25}
-                  delay={3500}
+                  text="I enjoy designing solutions that bring together cloud-native technologies, machine learning, and data-driven insights. Whether it's deploying models in the cloud, analyzing player performance through advanced sports metrics, or exploring the mechanics of financial systems, I'm always looking for ways to connect theory with practice."
+                  speed={20}
+                  delay={8000}
                   showCursor={false}
                 />
               </p>
               
               <p>
                 <TypewriterText
-                  text="seeking internships in ai, data science, and machine learning."
-                  speed={25}
-                  delay={5000}
+                  text="My projects often span full-stack development, distributed systems, and predictive analytics—fields where efficiency, intelligence, and creativity intersect. Sports analytics fuels my love for uncovering strategic insights from data, while cloud engineering allows me to build scalable, high-performance platforms that make those insights actionable."
+                  speed={20}
+                  delay={14000}
+                  showCursor={false}
+                />
+              </p>
+
+              <p>
+                <TypewriterText
+                  text="This site is a place where I showcase my projects, share ideas, and explore the technologies shaping the future. Feel free to dive in and reach out—I'm always open to connecting and collaborating."
+                  speed={20}
+                  delay={20000}
                   showCursor={true}
                 />
               </p>
@@ -50,7 +59,7 @@ const About = () => {
                 <TypewriterText
                   text="> status: studying + seeking internship opportunities"
                   speed={40}
-                  delay={7000}
+                  delay={27000}
                 />
               </p>
             </div>
