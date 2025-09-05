@@ -21,26 +21,75 @@ const Hero = () => {
           {/* Simple, clean heading */}
           <div className="space-y-3 sm:space-y-4 md:space-y-6 text-left w-full">
             <h1 className="text-xl sm:text-2xl md:text-4xl lg:text-5xl font-bold terminal-text break-words">
-              Hey, I'm <span className="terminal-success">Pulkiet</span>!
+              <TypewriterText 
+                text="Hey, I'm " 
+                speed={100} 
+                className="terminal-text"
+                showCursor={false}
+              />
+              <span className="terminal-success">
+                <TypewriterText 
+                  text="Pulkiet!" 
+                  speed={100} 
+                  delay={800}
+                  showCursor={true}
+                />
+              </span>
             </h1>
             
             <div className="text-sm sm:text-base md:text-lg terminal-muted space-y-1 sm:space-y-2">
-              <p className="break-words">I'm 20, based in <span className="terminal-accent">Toronto</span>.</p>
-              <p className="break-words">I've been building things for <span className="terminal-accent">1825+ days</span>.</p>
+              <p className="break-words">
+                <TypewriterText
+                  text="I'm 20, based in Toronto."
+                  speed={50}
+                  delay={2000}
+                  showCursor={false}
+                />
+              </p>
+              <p className="break-words">
+                <TypewriterText
+                  text="I've been building things for 1825+ days."
+                  speed={50}
+                  delay={3500}
+                  showCursor={false}
+                />
+              </p>
             </div>
             
             <div className="text-xs sm:text-sm md:text-base terminal-text space-y-2 leading-relaxed">
               <div className="space-y-2">
-                <h2 className="text-base sm:text-lg md:text-xl terminal-accent">I'm currently...</h2>
+                <h2 className="text-base sm:text-lg md:text-xl terminal-accent">
+                  <TypewriterText
+                    text="I'm currently..."
+                    speed={60}
+                    delay={5000}
+                    showCursor={false}
+                  />
+                </h2>
                 <div className="space-y-1 ml-2 sm:ml-4">
                   <p className="break-words leading-tight sm:leading-normal">
-                    <span className="terminal-success">{'>'}</span> Computer Engineering student specializing in <span className="terminal-accent">ML, AI, and Data Science</span>
+                    <TypewriterText
+                      text="> Computer Engineering student specializing in ML, AI, and Data Science"
+                      speed={40}
+                      delay={6500}
+                      showCursor={false}
+                    />
                   </p>
                   <p className="break-words leading-tight sm:leading-normal">
-                    <span className="terminal-success">{'>'}</span> Building next-generation software architectures
+                    <TypewriterText
+                      text="> Building next-generation software architectures"
+                      speed={40}
+                      delay={9000}
+                      showCursor={false}
+                    />
                   </p>
                   <p className="break-words leading-tight sm:leading-normal">
-                    <span className="terminal-success">{'>'}</span> Working on machine learning algorithms and data processing pipelines
+                    <TypewriterText
+                      text="> Working on machine learning algorithms and data processing pipelines"
+                      speed={40}
+                      delay={11500}
+                      showCursor={true}
+                    />
                   </p>
                 </div>
               </div>
