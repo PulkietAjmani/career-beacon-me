@@ -1,23 +1,28 @@
-import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Education from "@/components/Education";
-import Experience from "@/components/Experience";
-import Skills from "@/components/Skills";
-import Projects from "@/components/Projects";
-import Contact from "@/components/Contact";
+import {
+  SiteHeader,
+  Hero,
+  Experience,
+  Projects,
+  Skills,
+  Education,
+  Contact,
+  SiteFooter,
+} from "@/components/Site";
 
-const Index = () => {
-  return (
-    <div className="min-h-screen">
+const Index = () => (
+  <>
+    <a className="skip-link" href="#main">Skip to content</a>
+    <SiteHeader />
+    <main id="main">
       <Hero />
-      <About />
-      <Education />
       <Experience />
-      <Skills />
       <Projects />
+      <Skills />
+      <Education />
       <Contact />
-    </div>
-  );
-};
+    </main>
+    <SiteFooter />
+  </>
+);
 
 export default Index;
